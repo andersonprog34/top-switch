@@ -31,11 +31,11 @@
                                      "https://media.rawg.io/media/screenshots/536/5366720785b5d836692829999e9f8445.jpg"
                                  ],
                       "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
-                      "raw":  "1000xResist",
+                      "raw":  "1000xResist(Jogo bom narrativo)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -61,12 +61,11 @@
                       "id":  "d575b32d-1fdf-4a9f-9c73-7d195b6bc1da",
                       "title":  "198X",
                       "tags":  "Indie de vários gêneros",
-                      "cover":  "https://media.rawg.io/media/screenshots/896/8967763daab67323b37a1e86bfaf98f3.jpg",
+                      "cover":  "https://gamingbolt.com/wp-content/uploads/2019/05/198X.jpg",
                       "description":  "98X is an arcade epic. A coming-of-age story told through multiple games and genres, worlds and characters. Experience the thrill of shooting, driving, jumping, fighting and role-playing – combined with emotional, cinematic storytelling. This is a love letter to the golden age of arcade games – yet with a scope that was never possible in the actual 1980s.\nThe game is set in Suburbia, just outside the City, sometime in 198X. It follows the journey of Kid, a teenager stuck between the limitations ...",
                       "images":  [
-                                     "https://media.rawg.io/media/screenshots/176/1769884a124e3ff736326acaeef7dc21.jpg",
-                                     "https://media.rawg.io/media/screenshots/f12/f129773fb6ffb8501139c1a140d5bfcc.jpg",
-                                     "https://media.rawg.io/media/screenshots/d87/d87f6b5fb0f49e7ffdaa2da01931077b.jpg"
+                                     "https://www.gamespot.com/a/uploads/scale_super/172/1720905/3559253-198x%202019-07-05%2014-54-16-18.jpg",
+                                     "https://gamecritics.com/wp-content/uploads/2019/07/EAJF1IfU4AUfwnB.jpg"
                                  ],
                       "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
                       "raw":  "198X(Indie de vários gêneros)",
@@ -149,7 +148,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -263,7 +262,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -337,7 +336,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -390,11 +389,11 @@
                                      "https://media.rawg.io/media/screenshots/ad2/ad2e4f73ac71839178ea01ab66d8bf6c.jpg"
                                  ],
                       "genre":  "Terror",
-                      "raw":  "Alan wake (terror)",
+                      "raw":  "Alan wake(terror)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -527,7 +526,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -772,7 +771,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -890,6 +889,23 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "a160acd2-a3a9-4146-a7d8-ba73a75953b9",
+                      "title":  "Avatar legends: The fighting game",
+                      "tags":  "Luta",
+                      "genre":  "Luta",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Avatar legends: The fighting game(Luta)",
+                      "description":  "Jogo de Nintendo Switch. Luta",
+                      "cover":  "https://www.techpowerup.com/img/J0E3eR2bFWYU0ckW.jpg",
+                      "images":  [
+                                     "https://th.bing.com/th/id/R.04692c3de774a4585a0dca265992327e?rik=%2bmtc4mHz4aUV%2fw\u0026riu=http%3a%2f%2fres.cloudinary.com%2fybmedia%2fimage%2fupload%2fc_crop%2ce_improve%2ch_675%2cw_1200%2cx_0%2cy_0%2fc_fill%2cf_auto%2ch_900%2cq_auto%2cw_1600%2fv1%2fm%2fd%2f0%2fd090e711a249cd7333d5288b6aaf90bf166fdef8%2fAvatar-fighting-game-1.jpg\u0026ehk=MVe10Bt7fKBvENS%2fc8Od943yVcJqTpl4dUJA7A17zqU%3d\u0026risl=\u0026pid=ImgRaw\u0026r=0"
+                                 ]
+                  },
+                  {
                       "id":  "0d3c37a6-91c5-4b96-a5b6-d116a2e7d725",
                       "title":  "Avicii Invector",
                       "tags":  "Ritmo",
@@ -924,7 +940,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1000,7 +1016,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1283,7 +1299,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1416,7 +1432,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1699,7 +1715,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1903,7 +1919,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1922,7 +1938,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1945,6 +1961,23 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "c4f5f1c2-b424-46b4-8524-bf8ebf31e33b",
+                      "title":  "Captain Tsubasa 2: World fighters",
+                      "tags":  "Futebol",
+                      "genre":  "Esportes",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Captain Tsubasa 2: World fighters(Futebol)",
+                      "description":  "Jogo de Nintendo Switch. Futebol",
+                      "cover":  "https://cogconnected.com/wp-content/uploads/2026/08/CAPTAIN-TSUBASA-2-WORLD-FIGHTERS-Featured.jpg",
+                      "images":  [
+                                     "https://th.bing.com/th?id=OIF.ERG8mhm%2bOq1xeF%2fflVpsRA\u0026r=0\u0026rs=1\u0026pid=ImgDetMain\u0026o=7\u0026rm=3"
+                                 ]
+                  },
+                  {
                       "id":  "5c3d3f83-f3b6-4548-8634-afbc8a3224fe",
                       "title":  "Captain Tsubasa: Rise of New Champions",
                       "tags":  "Futebol",
@@ -1960,7 +1993,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1975,11 +2008,11 @@
                                      "https://media.rawg.io/media/screenshots/27f/27f3bb6e729877424d7159e189a9f54a.jpg"
                                  ],
                       "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
-                      "raw":  "Card Shark",
+                      "raw":  "Card Shark(trapaça de carta)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -1998,7 +2031,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2017,7 +2050,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2259,11 +2292,11 @@
                                      "https://media.rawg.io/media/screenshots/76c/76c9bde826ce1180172f5f82d1a7437c.jpg"
                                  ],
                       "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
-                      "raw":  "Cocoon ( Puzzle)",
+                      "raw":  "Cocoon(Puzzle)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2316,7 +2349,7 @@
                       "images":  [
                                      "https://nintendoeverything.com/wp-content/uploads/Constance.jpg"
                                  ],
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2333,7 +2366,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2375,6 +2408,25 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "9ed79d51-afd2-4d15-b4b1-0c14182843c5",
+                      "title":  "Core Keeper",
+                      "tags":  "",
+                      "genre":  "Simulador,jogo de criação,Fazenda e cozy games",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Core Keeper",
+                      "description":  "Drawn towards a mysterious relic, you are an explorer who awakens in an ancient cavern of creatures, resources and trinkets. Trapped deep underground will your survival skills be up to the task?\n\nMine relics and resources to build your base, craft new equipment, survive, and power up the Core. Defeat giant monsters, discover hidden secrets, farm crops, cook new recipes and explore a procedurally generated underground world in a mining sandbox adventure for 1-8 players.\n\nExplore a vast undergroun...",
+                      "cover":  "https://media.rawg.io/media/games/8d9/8d980d350e5b4661bba3a15afa7b04da.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/d49/d495eb5ab917a8b276cb84cfd3e353f8.jpg",
+                                     "https://media.rawg.io/media/screenshots/1e2/1e210061ecf8d9bdad0d0c882cae8fa1.jpg",
+                                     "https://media.rawg.io/media/screenshots/e2c/e2c787fd9fb2a2624cbf6b9b56c52a07.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "9b56b8e9-8bac-4155-9b3c-d261d2bff644",
                       "title":  "Coromon",
                       "tags":  "Pokémon like",
@@ -2390,7 +2442,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2447,7 +2499,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2506,6 +2558,25 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  true
+                  },
+                  {
+                      "id":  "57214109-480c-4520-b31e-df422f34a1fb",
+                      "title":  "Crow Country",
+                      "tags":  "Terror estilo Re de ps1",
+                      "genre":  "Terror",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Crow Country(Terror estilo Re de ps1)",
+                      "description":  "A survival horror game, where you’ll test yourself against puzzles and riddles as you investigate the eerie tranquility of the abandoned theme park. Don’t be deceived by the whimsical surroundings, something is awfully wrong in Crow Country.\nAs you unlock new areas, backtrack and discover more, you gradually piece together why Edward really shut down his park and where he mysteriously disappeared to. You’ve heard some pretty disturbing rumors, but they couldn’t possibly be true…..right?\nFor visi...",
+                      "cover":  "https://media.rawg.io/media/games/5d6/5d665730bdc7c100b7e2ef9c2ecc7002.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/d73/d7362cfabf4932f29f01b9b0c6987675.jpg",
+                                     "https://media.rawg.io/media/screenshots/f66/f6612dec62d0927ed75a1cc17cae7696.jpg",
+                                     "https://media.rawg.io/media/screenshots/a19/a196ca39f789305c7fcad901192dc104.jpg"
+                                 ]
                   },
                   {
                       "id":  "5c6ee598-799f-4829-aef5-232d56014283",
@@ -2603,6 +2674,25 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "5154a47b-90dd-48bf-914d-409280cbc582",
+                      "title":  "Cult of the lamb",
+                      "tags":  "Dungeon e fazendinha",
+                      "genre":  "Simulador,jogo de criação,Fazenda e cozy games",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Cult of the lamb(Dungeon e fazendinha)",
+                      "description":  "Start your own cult in a land of false prophets, venturing out into diverse and mysterious regions to build a loyal community of woodland worshippers and spread your Word to become the one true cult.",
+                      "cover":  "https://media.rawg.io/media/games/ab8/ab8217a1fe2ced388a388722734e6d16.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/60d/60d3d2424395f6c2896bdca47a292fe1.jpg",
+                                     "https://media.rawg.io/media/screenshots/b12/b12f69d94409953a19a149588db6cce8.jpg",
+                                     "https://media.rawg.io/media/screenshots/5d1/5d17e40abacbfa45d6ac8e55eac3224d.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "1ff70c2b-dfa2-4136-acef-737706c4d555",
                       "title":  "Cuphead",
                       "tags":  "Run and Gun",
@@ -2618,7 +2708,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2673,7 +2763,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2726,11 +2816,11 @@
                                      "https://media.rawg.io/media/screenshots/5e3/5e30d3025b31429fec2e5b4c5b0eedfc.jpg"
                                  ],
                       "genre":  "Metroidvânia",
-                      "raw":  "Dandara (MetroidvaniA)",
+                      "raw":  "Dandara(MetroidvaniA)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2825,7 +2915,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -2844,7 +2934,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3070,7 +3160,7 @@
                                      "https://media.rawg.io/media/screenshots/7ab/7abef852fa026c7b34c855116f5d740d.jpg",
                                      "https://media.rawg.io/media/screenshots/6d4/6d46053aa983b86d85440e659bd8abf1.jpg"
                                  ],
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3108,7 +3198,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3134,7 +3224,7 @@
                       "id":  "ca0271a4-de88-4cea-a03e-2ff66026770f",
                       "title":  "Disney Illusion Island",
                       "tags":  "Metroidvania",
-                      "cover":  "https://videogamedepotak.com/wp-content/uploads/2023/02/DISNEY-ILLUSION-ISLAND-NSW-000-045496599232.webp",
+                      "cover":  "https://d1lss44hh2trtw.cloudfront.net/assets/article/2023/02/08/disney-illusion-island-1_feature.jpg",
                       "description":  "Jogo de Nintendo Switch. Metroidvania",
                       "images":  [
                                      "https://d1lss44hh2trtw.cloudfront.net/assets/article/2023/02/08/disney-illusion-island-1_feature.jpg"
@@ -3277,7 +3367,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3315,7 +3405,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3334,7 +3424,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3369,10 +3459,10 @@
                                  ],
                       "genre":  "Luta",
                       "raw":  "Dragon Ball FighterZ(Luta)",
-                      "multiplayer":  false,
+                      "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3429,7 +3519,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3672,7 +3762,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3748,7 +3838,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3877,7 +3967,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3896,7 +3986,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -3991,7 +4081,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -4063,11 +4153,11 @@
                                      "https://media.rawg.io/media/screenshots/178/178f5fa7bf5b9c134ab1aaadb6a29e4b.jpg"
                                  ],
                       "genre":  "Metroidvânia",
-                      "raw":  "F.I.S.T (Metroidvania)",
+                      "raw":  "F.I.S.T(Metroidvania)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -4086,7 +4176,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -4448,6 +4538,24 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "f61858cf-aabf-4d14-8b71-b470154f683b",
+                      "title":  "Final Fantasy Resonance",
+                      "tags":  "Jrpg",
+                      "genre":  "RPG,RPG Tático e visual novel",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  true,
+                      "favorite":  false,
+                      "raw":  "Final Fantasy Resonance(Jrpg)",
+                      "description":  "Jogo de Nintendo Switch. Jrpg",
+                      "cover":  "https://media.rawg.io/media/screenshots/e79/e79f71ca3e876b54f4ca02c0a5d03aa2.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/0af/0af9b43d63490859db8a6ca012b03b53.jpg",
+                                     "https://media.rawg.io/media/screenshots/e79/e79f71ca3e876b54f4ca02c0a5d03aa2.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "1210a152-b715-4714-9aaa-b768ae9a3f06",
                       "title":  "Final Fantasy Tactics - The Ivalice Chronicles",
                       "tags":  "Jrpg tático",
@@ -4554,7 +4662,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -4655,7 +4763,7 @@
                       "title":  "Flashout 3",
                       "tags":  "corrida",
                       "cover":  "https://media.rawg.io/media/screenshots/3aa/3aa3802dfb9a2cf6cb7c2883bdd21393.jpg",
-                      "description":  "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+                      "description":  "CHECK OUT OUR OTHER GAMEShttps://store.steampowered.com/app/1105330\nhttps://store.steampowered.com/app/1795580\nhttps://store.steampowered.com/app/860620\nhttps://store.steampowered.com/app/990030\nOUR STRATEGY GAMEShttps://store.steampowered.com/app/1541790\nhttps://store.steampowered.com/app/1287000\nhttps://store.steampowered.com/app/1248060\nAbout the GameFLASHOUT IS BACK!\nWhere high speed meets high stakes. Where unforgiving combat, loud electronic music and addictive boosts of adrenaline mix up ...",
                       "images":  [
                                      "https://media.rawg.io/media/screenshots/fec/fecd29f917aa2f8f8f94116aa8358ab9.jpg",
                                      "https://media.rawg.io/media/screenshots/07c/07cb358e86e82436e15d6ddc5e6407bb.jpg",
@@ -4742,7 +4850,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -4799,7 +4907,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -4825,10 +4933,10 @@
                       "id":  "482b5c9c-eb94-40d2-baee-898b777d4a9c",
                       "title":  "Gal metal",
                       "tags":  "ritmo",
-                      "cover":  "https://www.christcenteredgamer.com/images2/galmetal/galmetal.png",
+                      "cover":  "https://tse4.mm.bing.net/th/id/OIP.zq52S5cFDl0-kgbQetGf6wHaDt?r=0\u0026rs=1\u0026pid=ImgDetMain\u0026o=7\u0026rm=3",
                       "description":  "Jogo de Nintendo Switch. ritmo",
                       "images":  [
-
+                                     "https://microless.com/cdn/products/e41d769c32f6ea8818893960c477a69c-hi.jpg"
                                  ],
                       "genre":  "Jogos de música",
                       "raw":  "Gal metal(ritmo)",
@@ -5005,7 +5113,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5047,6 +5155,25 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "9ee890ea-7af9-47b1-a224-e6e525d432cd",
+                      "title":  "Graveyard Keeper",
+                      "tags":  "Fazendinha de cemiterio",
+                      "genre":  "Simulador,jogo de criação,Fazenda e cozy games",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Graveyard Keeper(Fazendinha de cemiterio)",
+                      "description":  "Graveyard Keeper is the most inaccurate medieval cemetery management sim of the year. Build \u0026 manage your own graveyard while finding shortcuts to cut costs, expand into entertainment with witch-burning festivals, and scare nearby villagers into attending church. This is a game of capitalism and doing whatever it takes to build a thriving business.\n\nFace ethical dilemmas. Do you really want to spend money on that proper hotdog meat for the festival when you have so many resources lying around?\n\n...",
+                      "cover":  "https://media.rawg.io/media/screenshots/066/066eb1b7a3f332b8089645fbf8c3ebdc.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/f1e/f1e602597b3e812ce83222c93318329b.jpg",
+                                     "https://media.rawg.io/media/screenshots/90b/90b1570910eb0d9db4b30a02e01d84b2.jpg",
+                                     "https://media.rawg.io/media/screenshots/581/581da5f728b21c4534904701c0b3efaa.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "cdca68b4-adc4-4240-a574-9c5dc55f0091",
                       "title":  "Gravity circuit",
                       "tags":  "megaman like",
@@ -5063,11 +5190,11 @@
                       "nintendo":  false,
                       "favorite":  false,
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "1680faac-852b-45ee-8067-ed3ee57c5a0a",
-                      "title":  "Greak: memories ofazur",
+                      "title":  "Greak: memories of azur",
                       "tags":  "Metroidvania",
                       "cover":  "https://media.rawg.io/media/games/102/102b3f5639c57ca39e96ea1cb554f9e2.jpg",
                       "description":  "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
@@ -5077,7 +5204,7 @@
                                      "https://media.rawg.io/media/screenshots/284/28480531d39afb92d3f312eeae300e83.jpg"
                                  ],
                       "genre":  "Metroidvânia",
-                      "raw":  "Greak: memories ofazur (Metroidvania)",
+                      "raw":  "Greak: memories of azur(Metroidvania)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
@@ -5157,7 +5284,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5233,7 +5360,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5273,6 +5400,23 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "da997385-1f27-4ee9-b8cd-9eb8f23cc078",
+                      "title":  "Gurei",
+                      "tags":  "Boss rush",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Gurei(Boss rush)",
+                      "description":  "Jogo de Nintendo Switch. Boss rush",
+                      "cover":  "https://tse1.mm.bing.net/th/id/OIP.udulBB-U9ol-BykuKD8XNwAAAA?r=0\u0026rs=1\u0026pid=ImgDetMain\u0026o=7\u0026rm=3",
+                      "images":  [
+                                     "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/store/software/switch/70010000117929/10e94a4b37b1effdb0dfc02f8800f6d8eeb257a174dd40a01c4592b1029eb413"
+                                 ]
                   },
                   {
                       "id":  "e3d24f76-8cad-438e-9e2d-ff2080d6a26a",
@@ -5383,7 +5527,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5404,6 +5548,25 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "2e5b5c03-3338-4b21-92dd-c75196f7449f",
+                      "title":  "Heave ho 2",
+                      "tags":  "",
+                      "genre":  "Party game",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Heave ho 2",
+                      "description":  "“Heave Ho” is a physics-based local multiplayer adventure across an impossibly wide ravine, tasks up to four players with a simple goal – don’t fall to your death!",
+                      "cover":  "https://media.rawg.io/media/screenshots/e4a/e4a8cd08b6b73800a2d823ceb69f2a98.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/ef3/ef397d23f007be00d50ddd0e7f41cab6.jpg",
+                                     "https://media.rawg.io/media/screenshots/db9/db9886749b711ad343ea9622b96ed9a2.jpg",
+                                     "https://media.rawg.io/media/screenshots/4e3/4e3fa33f0a36b5289a5aa4f62f4c97e1.jpg"
+                                 ]
                   },
                   {
                       "id":  "d39751a9-d85f-4f4e-8f1e-67c2cda3403b",
@@ -5440,7 +5603,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5550,11 +5713,11 @@
                                      "https://media.rawg.io/media/screenshots/723/7237d0c546b0d17a6a226f38823081d4.jpg"
                                  ],
                       "genre":  "Metroidvânia",
-                      "raw":  "Hollow Knight (Metroidvania)",
+                      "raw":  "Hollow Knight(Metroidvania)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5615,25 +5778,6 @@
                       "traducao":  false
                   },
                   {
-                      "id":  "a2634c9f-89fe-45c3-84b4-6ab13dd994c5",
-                      "title":  "Hot Wheels Unleashed",
-                      "tags":  "",
-                      "cover":  "https://media.rawg.io/media/games/201/201feb4db3118c1440ebdce03e61e3fb.jpg",
-                      "description":  "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-                      "images":  [
-                                     "https://media.rawg.io/media/screenshots/559/559ab6b928e8b224b586f27c17140f2c.jpg",
-                                     "https://media.rawg.io/media/screenshots/b6b/b6bbffe55ed45f362921748fde8f94bd.jpg",
-                                     "https://media.rawg.io/media/screenshots/a07/a079fb1808dd91a5ddca09b4a18df22e.jpg"
-                                 ],
-                      "genre":  "Corrida",
-                      "raw":  "Hot Wheels Unleashed",
-                      "multiplayer":  true,
-                      "nintendo":  false,
-                      "favorite":  false,
-                      "ptBr":  false,
-                      "traducao":  false
-                  },
-                  {
                       "id":  "59caa187-cb84-4761-926a-4b5386881749",
                       "title":  "Hot Wheels Unleashed 2",
                       "tags":  "",
@@ -5649,7 +5793,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5800,7 +5944,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5819,7 +5963,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -5929,11 +6073,11 @@
                                      "https://media.rawg.io/media/screenshots/ff0/ff022fd83f590c39f7d624179415bbf5.jpg"
                                  ],
                       "genre":  "Metroidvânia",
-                      "raw":  "Islets (metroidvania)",
+                      "raw":  "Islets(metroidvania)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -6047,7 +6191,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -6260,6 +6404,25 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "f283323b-87b8-4a4c-9a9f-6740e36bdaef",
+                      "title":  "KINGDOM HEARTS -HD 1.5+2.5 ReMIX",
+                      "tags":  "Jrpg",
+                      "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "KINGDOM HEARTS -HD 1.5+2.5 ReMIX(Jrpg)",
+                      "description":  "KINGDOM HEARTS INTEGRUM MASTERPIECE\n※The items in this bundle are also available as individual purchases.\nExperience the full story of KINGDOM HEARTS! The journey begins in KINGDOM HEARTS -HD 1.5+2.5 ReMIX- as Sora, Donald, and Goofy battle the Heartless, making friends and having spectacular adventures along the way. The story culminates in KINGDOM HEARTS III + Re Mind, where our heroes take on tremendous challenges and persevere against the darkness threatening iconic Disney and Pixar worlds.\n...",
+                      "cover":  "https://media.rawg.io/media/screenshots/c63/c63dd7138b94cf9b9ee47ac4b7971e3f.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/f6a/f6a7a739d35f4a6c275ea8caf6dca79f.jpg",
+                                     "https://media.rawg.io/media/screenshots/012/012a06da5e2fe9f53c225f2430ad094b.jpg",
+                                     "https://media.rawg.io/media/screenshots/f0e/f0ef682791e3e2de8ded0908e82d3bd9.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "b83baf08-5ad8-4925-8666-5ef86bad26d6",
                       "title":  "Kingdom Hearts: Melody of Memory",
                       "tags":  "Ritmo",
@@ -6429,6 +6592,23 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "b409601b-720e-4ce0-8483-99f0e71f9529",
+                      "title":  "Kusan city of wolves",
+                      "tags":  "Hotline Miami like",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Kusan city of wolves(Hotline Miami like)",
+                      "description":  "Jogo de Nintendo Switch. Hotline Miami like",
+                      "cover":  "https://tse4.mm.bing.net/th/id/OIP.B7_VQo4m6c070Vpz_6YTXAHaEK?r=0\u0026rs=1\u0026pid=ImgDetMain\u0026o=7\u0026rm=3",
+                      "images":  [
+                                     "https://tse1.mm.bing.net/th/id/OIP.P8O_fUzv-2ewzYC6g8wZJAHaEK?r=0\u0026rs=1\u0026pid=ImgDetMain\u0026o=7\u0026rm=3"
+                                 ]
+                  },
+                  {
                       "id":  "560e7ffe-be33-48ab-a7da-30980267f881",
                       "title":  "L.A. Noire",
                       "tags":  "",
@@ -6546,7 +6726,7 @@
                       "title":  "LEGO 2K Drive",
                       "tags":  "corrida mundo aberto",
                       "cover":  "https://media.rawg.io/media/games/008/008e8cff1f2211281dacd48ec54a4dba.jpg",
-                      "description":  "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+                      "description":  "Welcome to Bricklandia, home of a massive open-world LEGO® driving adventure. Race anywhere, play with anyone, build your dream rides, and defeat a cast of wacky racing rivals for the coveted Sky Trophy!\n\nIn LEGO 2K Drive, your awesome transforming vehicles give you the freedom to speed seamlessly across riveting racetracks, off-road terrain, and open waters. Get behind the wheel and gear up for tons of open-world exploration and thrilling races! Take on the exciting Story mode, jump into a sing...",
                       "images":  [
                                      "https://media.rawg.io/media/screenshots/d1e/d1eec0bd2138c9c5db3eb435d84f3d26.jpg",
                                      "https://media.rawg.io/media/screenshots/90f/90fb4a544e2902383c90518202ed5378_jEIctRa.jpg",
@@ -6557,7 +6737,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -6614,7 +6794,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -7251,7 +7431,7 @@
                       "multiplayer":  true,
                       "nintendo":  true,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -7346,6 +7526,40 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  true
+                  },
+                  {
+                      "id":  "d0ddb9ea-108b-461e-80b0-74ed2f3c7902",
+                      "title":  "Marsupilami 2: Salsa Palombia",
+                      "tags":  "",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Marsupilami 2: Salsa Palombia",
+                      "description":  "Jogo de Nintendo Switch.",
+                      "cover":  "https://sm.ign.com/t/ign_es/screenshot/default/marsupilami-2-salsa-palombia_aa8p.1280.jpg",
+                      "images":  [
+                                     "https://dailynintendo.nl/wp-content/uploads/2026/05/Marsupilami-2-Salsa-Palombia-2-1024x550.jpg"
+                                 ]
+                  },
+                  {
+                      "id":  "609788df-ac92-41ef-9a53-4e5b7ee288d6",
+                      "title":  "Marvel Cosmic Invasion",
+                      "tags":  "",
+                      "genre":  "Briga de rua, Runandgun",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Marvel Cosmic Invasion",
+                      "description":  "Marvel Cosmic Invasion is an action game developed by Tribute Games. It released in Dec 1, 2025. Most rawgers rated the game as \"Meh\". Marvel Cosmic Invasion is available on Linux, Nintendo Switch, Xbox Series S/X and PC. Fred Gemus directed the game. Tee Lopes scored the game.",
+                      "cover":  "https://media.rawg.io/media/games/d38/d383be9a8e6b802295d9e6aeac901943.jpg",
+                      "images":  [
+
+                                 ]
                   },
                   {
                       "id":  "8b53131c-6d10-4e16-8427-57c3e2d5b580",
@@ -7443,6 +7657,23 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "fb1f5d5d-401c-4963-92c4-c974694f01d3",
+                      "title":  "Mega Man Dual Override",
+                      "tags":  "Plataforma 2d",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Mega Man Dual Override(Plataforma 2d)",
+                      "description":  "Mega Man, known as Rockman (ロックマン, Rokkuman) in Japan, is a 1987 action-platform video game developed and published by Capcom for the Nintendo Entertainment System (NES). It was directed by Akira Kitamura, with Nobuyuki Matsushima as lead programmer, and is the first game of the Mega Man franchise and the original video game series. Mega Man was produced by a small team specifically for the home console market, a first for Capcom, who previously focused on arcade titles.\nThe game begins the stru...",
+                      "cover":  "https://www.kamisama.com.br/wp-content/uploads/2026/08/Megaman.jpg",
+                      "images":  [
+                                     "https://assets.gamehaunt.com/media/Mega-Man-Dual-Override_2025_12-11-25_001-scaled.webp.webp"
+                                 ]
+                  },
+                  {
                       "id":  "5266b4e9-e6d6-4f19-a29d-8d8645a7e406",
                       "title":  "Mega Man Legacy Collection 1 e 2",
                       "tags":  "coleção do megaman 1 ao 10",
@@ -7458,7 +7689,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -7633,6 +7864,24 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "290e1545-47db-4687-89c3-d2f69769d68f",
+                      "title":  "Metal Gear Solid: Master Collection 2",
+                      "tags":  "METAL GEAR 4 E PEACE WALKER",
+                      "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Metal Gear Solid: Master Collection 2(METAL GEAR 4 E PEACE WALKER)",
+                      "description":  "Jogo de Nintendo Switch. METAL GEAR 4 E PEACE WALKER",
+                      "cover":  "https://image.api.playstation.com/vulcan/ap/rnd/202601/2201/10c1fc1cb379073791df85ad3bd235930896bfa9b20fa1f1.png",
+                      "images":  [
+                                     "https://www.pelaaja.fi/wp-content/uploads/2026/02/Metal-Gear-Solid-Master-Collection-Vol.-2-1536x864.jpg",
+                                     "https://th.bing.com/th/id/R.d0d4fedaac4292951c469e806b164b97?rik=sGGglspQbFs%2bjg\u0026riu=http%3a%2f%2fwww.hardcoregaming101.net%2fwp-content%2fuploads%2f2023%2f05%2fpeace-walker-ps3-29.jpg\u0026ehk=oQcHYvYW6krqWsgS04nhNgbdHFzxMZBtagTXIoWKBe8%3d\u0026risl=\u0026pid=ImgRaw\u0026r=0"
+                                 ]
+                  },
+                  {
                       "id":  "5524e435-75cc-495b-b2e5-25322cc7a016",
                       "title":  "Metal slug tactics",
                       "tags":  "rogue like tático",
@@ -7766,6 +8015,25 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "411d396f-f55c-474f-8210-b61b0a8d8f9d",
+                      "title":  "Minishoot\u0027 Adventures",
+                      "tags":  "Metroidvânia de navinha",
+                      "genre":  "Metroidvânia",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Minishoot\u0027 Adventures(Metroidvânia de navinha)",
+                      "description":  "STAY IN TOUCH WITH US \u003c3\nAbout the GameTHE UNCHOSEN HAS RETURNED...His minions have emerged from the underworld, your village has been destroyed, and all your friends are now trapped in corrupted crystal... Embark on a journey to save the world in this bullet-filled adventure, born from our desire to mix the joy of open-ended exploration with a top-down shooter\u0027s juicy game feel.\nENGAGE WITH TIGHT COMBATTake control of a swift and responsive spaceship, and shoot your way through handcrafted enco...",
+                      "cover":  "https://media.rawg.io/media/screenshots/f9e/f9e56960654865428323477c3b03712e.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/89e/89e30aecdfff0151ddc4b48278cd23f6.jpg",
+                                     "https://media.rawg.io/media/screenshots/7a6/7a68a6c237f31776be3503703e0f48fa.jpg",
+                                     "https://media.rawg.io/media/screenshots/f5d/f5d3eb2a562ba4e33a385e51583af807.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "af56b6b5-855d-40bf-9122-c7db8a310c25",
                       "title":  "Mio: memories in orbit",
                       "tags":  "metroidvania",
@@ -7781,7 +8049,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -7821,6 +8089,23 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "b0ed78d9-7016-43e1-81de-9c084fdac2a6",
+                      "title":  "Monopoly: Star Wars™ Heroes vs. Villains",
+                      "tags":  "Tabuleiro",
+                      "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Monopoly: Star Wars™ Heroes vs. Villains(Tabuleiro)",
+                      "description":  "Banco imobiliário de Star Wars",
+                      "cover":  "https://www.nintendo-insider.com/wp-content/uploads/2026/04/monopoly_star_wars_heroes_vs_villains_banner-1600x900.jpg",
+                      "images":  [
+                                     "https://www.nintendo-insider.com/wp-content/uploads/2026/03/monopoly_star_wars_heroes_vs_villains_screenshot_6-1600x900.jpeg"
+                                 ]
                   },
                   {
                       "id":  "180ba8fb-4674-46bb-8574-77eb3cb5e74b",
@@ -7876,7 +8161,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -7897,6 +8182,23 @@
                       "favorite":  false,
                       "ptBr":  true,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "7a25c634-2d05-4833-84e1-abeb03d9ff68",
+                      "title":  "Moonlight Peaks",
+                      "tags":  "Fazendinha de vampiro",
+                      "genre":  "Simulador,jogo de criação,Fazenda e cozy games",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Moonlight Peaks(Fazendinha de vampiro)",
+                      "description":  "Jogo de Nintendo Switch. Fazendinha de vampiro",
+                      "cover":  "https://nintendoeverything.com/wp-content/uploads/Moonlight-Peaks-1.4.11-update.jpg",
+                      "images":  [
+                                     "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2209900/ss_cec1c9ee599b0c24b096dca38535906d7a838af1.1920x1080.jpg?t=1756305749"
+                                 ]
                   },
                   {
                       "id":  "91bd85dd-d6ad-47b2-95fc-33c6be447ac3",
@@ -7990,7 +8292,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8028,7 +8330,7 @@
                                      "https://media.rawg.io/media/screenshots/2cc/2cc5d5c595d773d022693946ce66cc5d.jpg",
                                      "https://media.rawg.io/media/screenshots/eb8/eb838f84a04b32cdbae14c59fd9804ae.jpg"
                                  ],
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8104,7 +8406,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8123,22 +8425,20 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
                       "id":  "fd6b533e-5d57-46a9-9339-faa7b5ca665a",
-                      "title":  "Naruto X Boruto connections",
+                      "title":  "Naruto X Boruto: Ultimate Ninja Storm Connections",
                       "tags":  "Luta",
-                      "cover":  "https://media.rawg.io/media/screenshots/b56/b56c8500b4760e23ccc1f42e4f10a642.jpg",
-                      "description":  "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
+                      "cover":  "https://media.rawg.io/media/screenshots/d35/d3536ff5243b0720b863dda14dd40bdf.jpg",
+                      "description":  "Bandai Namco has unveiled Naruto x Boruto: Ultimate Ninja Storm Connections, which combines key Naruto and Sasuke story points from the main four games in the series in an updated way.\n\nPlayers will be treated to an entirely new storyline. Also, CyberConnect2 studio, which is responsible for the creation of the project, will add new characters in addition to the existing 124. The first will be Asura and Indra.",
                       "images":  [
-                                     "https://media.rawg.io/media/screenshots/1ff/1ff4d627e0a107529da54cbfe031a2aa.jpg",
-                                     "https://media.rawg.io/media/screenshots/27d/27d8027a524f4e07c6d76440264ca6f2.jpg",
-                                     "https://media.rawg.io/media/screenshots/adb/adb19bb2f45e7b1e7566d9ffdec912c4.jpg"
+                                     "https://media.rawg.io/media/screenshots/b2a/b2ad1839d7ec990acab17298ff5886d4.jpg"
                                  ],
                       "genre":  "Luta",
-                      "raw":  "Naruto X Boruto connections(Luta)",
+                      "raw":  "Naruto X Boruto: Ultimate Ninja Storm Connections(Luta)",
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
@@ -8218,7 +8518,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8389,7 +8689,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8408,7 +8708,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8484,7 +8784,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8505,6 +8805,25 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  true
+                  },
+                  {
+                      "id":  "ce1504a8-78b7-4b58-858f-369a7e62cda2",
+                      "title":  "Night in the woods",
+                      "tags":  "Indie narrativo",
+                      "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Night in the woods(Indie narrativo)",
+                      "description":  "Night in the Woods is a quest game developed by Infinite Fall.\n\n###Plot\nNight in the Woods takes place in a universe of anthropomorphic animals. A cat named May returns back to her hometown of Possum Springs because of a dissociative disorder that does not let her recognize other people something other than rectangular shapes. May had dropped out of college and she does not know what to do with her life yet. She got back into the town to hang out with her old friends or simply walk around the to...",
+                      "cover":  "https://media.rawg.io/media/games/b0a/b0a370527fea0e824225269d4a8797db.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/aef/aef9cb316c0a572cc20a3a63d7441d45.jpg",
+                                     "https://media.rawg.io/media/screenshots/011/01125514f3ce39fb01fd276f0d230336.jpg",
+                                     "https://media.rawg.io/media/screenshots/1a5/1a5da285e10a556cdf7dc4e1e1f0fdbd.jpg"
+                                 ]
                   },
                   {
                       "id":  "ebeb9275-c8a3-4fe5-a306-d584ec78f801",
@@ -8543,6 +8862,44 @@
                       "favorite":  false,
                       "ptBr":  true,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "1b8d7d13-52e5-4e96-b5dd-98a785329cf7",
+                      "title":  "NINJA GAIDEN: Master Collection",
+                      "tags":  "Hack n slash",
+                      "genre":  "Souls like e Hack n Slash",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "NINJA GAIDEN: Master Collection(Hack n slash)",
+                      "description":  "Three extremely high speed and intense ninja action games are now available in one package!\nEnjoy 3 games from the NINJA GAIDEN series in this single collection.　\n\nThe nostalgic yet timeless high-speed action of the series unfolds on the latest hardware, so look forward to heated battles with fearsome opponents!\n\nIn addition to Ryu Hayabusa, the 4 female characters Ayane, Rachel, Momiji, and Kasumi are also playable. Pair up favorite characters, and switch between characters during battles....",
+                      "cover":  "https://media.rawg.io/media/games/4ba/4ba82cbd691f84df4f63ed6dfa74e5f7.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/c9c/c9c2da9b2a0b02e74bef09ed5cc831ca.jpg",
+                                     "https://media.rawg.io/media/screenshots/09f/09fa6f11193edbc2580c3d5f23bf4f26.jpg",
+                                     "https://media.rawg.io/media/screenshots/5c5/5c5e25f3305762423a3cc057d69d2275.jpg"
+                                 ]
+                  },
+                  {
+                      "id":  "ddb875d7-d4d8-4e55-b6a6-6f368e90b39d",
+                      "title":  "Ninja Gaiden: Ragebound",
+                      "tags":  "",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Ninja Gaiden: Ragebound",
+                      "description":  "A brand-new side-scrolling entry to the NINJA GAIDEN series from the team behind Blasphemous, NINJA GAIDEN: Ragebound redefines the classic platformer saga in a spectacular, thrilling and challenging ninja adventure.",
+                      "cover":  "https://media.rawg.io/media/games/40c/40c911198ddaf503afa3a9674199b906.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/1f2/1f2979062ee6886bd7d0420cc6dd52a1.jpg",
+                                     "https://media.rawg.io/media/screenshots/34e/34ed73f74baf9a42a86bee358440abef.jpg",
+                                     "https://media.rawg.io/media/screenshots/251/251d9c8fdc48d77041ec36211277c440.jpg"
+                                 ]
                   },
                   {
                       "id":  "07912338-131a-434d-a7cc-06b5dcabd5a3",
@@ -8595,7 +8952,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8610,11 +8967,11 @@
                                      "https://media.rawg.io/media/screenshots/6a7/6a766ebcc837efc2d324a44a81959a3a.jpg"
                                  ],
                       "genre":  "Mundo aberto,Sandbox",
-                      "raw":  "No Man Sky (Mundo Aberto)",
+                      "raw":  "No Man Sky(Mundo Aberto)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8688,7 +9045,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8707,7 +9064,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -8915,7 +9272,7 @@
                       "nintendo":  false,
                       "favorite":  false,
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "f6fa6b96-462e-4307-8d0d-16126ba344ac",
@@ -9046,7 +9403,7 @@
                       "nintendo":  false,
                       "favorite":  false,
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "129a3018-e3bd-47e2-9ff6-ef2da65a6f81",
@@ -9102,7 +9459,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -9345,7 +9702,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -9577,6 +9934,23 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "cfddcd12-52a3-419c-8aef-41eb2f5f8c5a",
+                      "title":  "Pokemon Legends: Z-A",
+                      "tags":  "",
+                      "genre":  "RPG,RPG Tático e visual novel",
+                      "multiplayer":  false,
+                      "nintendo":  true,
+                      "ptBr":  false,
+                      "traducao":  true,
+                      "favorite":  false,
+                      "raw":  "Pokemon Legends: Z-A",
+                      "description":  "The story is set in Lumiose City, where an urban redevelopment plan is underway to shape the city into a place that belongs to both people and Pokémon. Compared to Lumiose City as it appeared in the Pokémon X and Pokémon Y games, released in 2013, more greenery now adorns the city, alongside facilities with a cutting-edge feel.\n\nIn Lumiose City, spaces frequented by people—such as shopping arcades, cafés, and restaurants—coexist with more natural areas, such as waterfronts and verdant parks. At ...",
+                      "cover":  "https://media.rawg.io/media/games/845/84559a11f5ee0c73f23a4e3016cf7cba.jpg",
+                      "images":  [
+
+                                 ]
+                  },
+                  {
                       "id":  "f9af5bd3-f193-43a0-a05a-edf22a8d5991",
                       "title":  "Pokemon Scarlet and Violet",
                       "tags":  "Jrpg",
@@ -9589,7 +9963,7 @@
                                  ],
                       "genre":  "RPG,RPG Tático e visual novel",
                       "raw":  "Pokemon Scarlet and Violet(Jrpg)",
-                      "multiplayer":  true,
+                      "multiplayer":  false,
                       "nintendo":  true,
                       "favorite":  false,
                       "ptBr":  false,
@@ -9597,7 +9971,7 @@
                   },
                   {
                       "id":  "fee19fe0-e826-458e-bc9f-ce5c968fcaca",
-                      "title":  "Pokémon Sword and Shield",
+                      "title":  "Pokemon Sword and Shield",
                       "tags":  "Jrpg",
                       "cover":  "https://media.rawg.io/media/games/82f/82f7b1424c5ee7eebee83faf694889c5.jpg",
                       "description":  "Pokémon Sword and Pokémon Shield will be set in Galar, an expansive region with many environments—idyllic countryside, contemporary cities, thick forests, and craggy, snow-covered mountains. The people and Pokémon live together in this region, and they’ve worked together to develop the industries here.\n\nThe adventure begins in Pokémon Sword and Pokémon Shield when players choose one of three new Pokémon—Grookey, Scorbunny, or Sobble. Grookey, a Grass-type Chimp Pokémon, is mischievous and full o...",
@@ -9607,7 +9981,7 @@
                                      "https://media.rawg.io/media/screenshots/559/55927d65a4031ecae28e9ac71cf5c5e9.jpg"
                                  ],
                       "genre":  "RPG,RPG Tático e visual novel",
-                      "raw":  "Pokémon Sword and Shield(Jrpg)",
+                      "raw":  "Pokemon Sword and Shield(Jrpg)",
                       "multiplayer":  false,
                       "nintendo":  true,
                       "favorite":  false,
@@ -9616,7 +9990,7 @@
                   },
                   {
                       "id":  "3ea75182-4c46-47d4-b1a8-2f7edd69a103",
-                      "title":  "Pokémon: Let\u0027s Go, Pikachu! and Eevee!",
+                      "title":  "Pokemon: Let\u0027s Go, Pikachu! and Eevee!",
                       "tags":  "Jrpg",
                       "cover":  "https://media.rawg.io/media/games/6a6/6a68e7e64bf02c9e9b0f090491df93e9.jpg",
                       "description":  "Pokemon: Let\u0027s Go, Pikachu! and Let\u0027s Go, Eevee! are two versions of the same game based on the Pokemon franchise. They are the first Pokemon games made for Nintendo Switch. Both of them are loose remakes of the 1998 game Pokemon Yellow that was released for Game Boy. Both games are set in the region of Kanto in the Pokemon universe. \n\n###Gameplay\nAs usual in the Pokemon games, the players use their Pokemon (small monsters) to fight against other Pokemon, either wild or controlled by other ch...",
@@ -9626,7 +10000,7 @@
                                      "https://media.rawg.io/media/screenshots/98f/98f06870dd99a73bf9a8a0010f026234.jpg"
                                  ],
                       "genre":  "RPG,RPG Tático e visual novel",
-                      "raw":  "Pokémon: Let\u0027s Go, Pikachu! and Eevee!(Jrpg)",
+                      "raw":  "Pokemon: Let\u0027s Go, Pikachu! and Eevee!(Jrpg)",
                       "multiplayer":  true,
                       "nintendo":  true,
                       "favorite":  false,
@@ -9686,7 +10060,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -9743,7 +10117,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -9935,6 +10309,25 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "6f4729cd-8d60-42a1-a534-f5ae918e48e3",
+                      "title":  "Rayman Legends",
+                      "tags":  "Plataforma 2d",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Rayman Legends(Plataforma 2d)",
+                      "description":  "Rayman Legends is a fifth main title in the original series of platform games. The new Rayman chapter is a direct sequel to the 2011 game Rayman Origins. The game is set in an imaginary world inhabited by both friendly and hostile creatures. The main character Rayman, a shapeless magical being, accompanied by his closest friends is expected to protect the fictional world from evil. The story begins a century after the Origins events. Bubble Dreamers’ nightmares as well as the Magician (both are ...",
+                      "cover":  "https://media.rawg.io/media/games/85c/85c8ae70e7cdf0105f06ef6bdce63b8b.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/764/764cccdd8d67c27011222cac72c3b87b.jpg",
+                                     "https://media.rawg.io/media/screenshots/8e2/8e2e6cef21e4ba2755337089d60f9672.jpg",
+                                     "https://media.rawg.io/media/screenshots/a8d/a8d250cc8fb0f333bb9d6d7596b4f60e.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "55d0ae51-2bd4-4033-b3a7-05ed3c7dd72f",
                       "title":  "Record of Lodoss War: Deedlit in Wonder Labyrinth",
                       "tags":  "Metroidvania",
@@ -10027,7 +10420,7 @@
                       "nintendo":  false,
                       "favorite":  false,
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "df451373-dd42-402c-a883-d8a59cfd7c55",
@@ -10083,7 +10476,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -10121,7 +10514,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -10142,6 +10535,25 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  true
+                  },
+                  {
+                      "id":  "2d2ed81c-9edf-41c8-be7a-dd3070d13cdd",
+                      "title":  "Rhythm Heaven Groove",
+                      "tags":  "",
+                      "genre":  "Jogos de música",
+                      "multiplayer":  true,
+                      "nintendo":  true,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Rhythm Heaven Groove",
+                      "description":  "Rhythm Heaven puts the music in your hands and some rhythm in your life.\nLet the music move you as you tap and slide your stylus on the touch\nscreen to the beat of more than 50 musical rhythm games. The controls\nare as natural as tapping your finger to music.\n\nSimple and intuitive controls bring you closer than ever to the music\n- it\u0027s as simple as tapping your finger and yet challenging enough to\nkeep you on your toes.\n\nMusic games continue to be extremely popular, and Rhythm Heaven\ndelivers a ...",
+                      "cover":  "https://media.rawg.io/media/screenshots/55d/55dc67486fb6e1ea23dc14289474346a.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/e39/e39e5ef868ab7698ab0f39c64f902d73.jpg",
+                                     "https://media.rawg.io/media/screenshots/687/687606bf24755e5325f4b56f75e8cda8.jpg",
+                                     "https://media.rawg.io/media/screenshots/65f/65f31076ed3473b97fddd14ee10736fc.jpg"
+                                 ]
                   },
                   {
                       "id":  "db1f78e5-56b8-4614-86d3-6751e4dc09c5",
@@ -10368,7 +10780,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -10919,6 +11331,25 @@
                       "traducao":  true
                   },
                   {
+                      "id":  "fc20518e-8b18-4c47-8daf-f113dc44b86f",
+                      "title":  "Shadowverse champions",
+                      "tags":  "Card game",
+                      "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Shadowverse champions(Card game)",
+                      "description":  "\"One of my favorite games this year\" - IGN\nFrom the creators of mobile sensations Rage of Bahamut and Granblue Fantasy, Shadowverse features AAA artwork and unique game mechanics that make it the most visually and tactically rich CCG on the market.\n- BATTLE real–time opponents from around the world, or enjoy the fully voiced story mode\n- STRATEGIZE with innovative mechanics that guarantee epic battles\n- MASTER seven character classes each with unique play styles and killer cards\n- SUMMON 800+ ca...",
+                      "cover":  "https://media.rawg.io/media/screenshots/ca2/ca257e3481af0b2c8149d6600440aa85.jpeg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/f37/f37b30f8dc397ddc070a45bbd704f3ce.jpg",
+                                     "https://media.rawg.io/media/screenshots/42a/42ac573045d6f40c1ef07f5fdca4bee6.jpg",
+                                     "https://media.rawg.io/media/screenshots/ee1/ee178468cec32183be51120f7d0d6a08.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "de6a7dfe-dab4-4aa6-9d69-cc88ae7ba38a",
                       "title":  "Shantae and the Seven Sirens",
                       "tags":  "metroidvania",
@@ -10935,6 +11366,25 @@
                       "favorite":  false,
                       "ptBr":  false,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "b9f39074-3b22-481e-ae50-7471bb2e5d40",
+                      "title":  "Shard Squad",
+                      "tags":  "Survivors like",
+                      "genre":  "Rogue Like",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Shard Squad(Survivors like)",
+                      "description":  "Survive an insane army of enemies with a squad of elemental creatures! Recruit new members for your team by defeating the bosses that cross your path, and combine their traits to unlock powerful effects! Unity not only brings strength, it also creates new abilities!MEET THE SHARDSOver 20 Shards can join your squad! Experiment and discover which ones will become your favorites!FORM AN ELEMENTAL SQUADChoose Shards of Fire, Electric, Water, Nature, and Crystal! Your squad, your rules! Build the tea...",
+                      "cover":  "https://tse4.mm.bing.net/th/id/OIP.9-sd_nqfFxE7CWWmNQu0VgHaEK?r=0\u0026rs=1\u0026pid=ImgDetMain\u0026o=7\u0026rm=3",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/2ec/2ecbc73df67d1b154bb1338692fedb89.jpg",
+                                     "https://media.rawg.io/media/screenshots/64d/64d9b7b825fa5b85f0ccf8ae2c542291.jpg",
+                                     "https://media.rawg.io/media/screenshots/d35/d35339799d6caf4648ec7fc800e0bf6f.jpg"
+                                 ]
                   },
                   {
                       "id":  "5faba7bb-4b75-4490-af75-f725eb05d571",
@@ -11049,6 +11499,25 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "370af1e1-c037-4a8d-b858-0c1e630027c2",
+                      "title":  "Shinobi: Art of Vengeance",
+                      "tags":  "",
+                      "genre":  "Plataforma,Ação,Aventura",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Shinobi: Art of Vengeance",
+                      "description":  "The iconic SHINOBI returns in an all-new 2D action platformer with a unique hand-drawn look created by the team behind the hit brawler Streets of Rage 4.\n\nPlay as the legendary Shinobi Joe Musashi, master of the ninja arts. After finding your village burned to the ground and your clan turned into stone, you must set off on a quest for vengeance, ready to face an unparalleled evil and avenge your clan.",
+                      "cover":  "https://media.rawg.io/media/games/315/315d9e69af46bd985ed2dee284a8c0ac.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/79d/79ddec219189645a6da331698adbde09.jpg",
+                                     "https://media.rawg.io/media/screenshots/a47/a4736718de6bb5ff282b8cf764d4ba31.jpg",
+                                     "https://media.rawg.io/media/screenshots/9ff/9ffa35d80ff878d1c80bc595f2bb70b5.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "d337aa02-b04f-427c-a3fc-e5a538daa520",
                       "title":  "Shovel Knight Dig",
                       "tags":  "roguelike",
@@ -11064,7 +11533,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -11083,7 +11552,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -11459,7 +11928,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -11554,7 +12023,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  true
                   },
                   {
@@ -11818,7 +12287,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -11837,7 +12306,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -11988,7 +12457,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12138,7 +12607,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12289,7 +12758,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12346,7 +12815,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12422,7 +12891,7 @@
                                      "https://media.rawg.io/media/screenshots/c69/c6962ca0448e505f4a3f7fee40b0763c.jpg",
                                      "https://media.rawg.io/media/screenshots/5c8/5c86ddad098f86c728af5a60ee546cd3.jpg"
                                  ],
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12874,7 +13343,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12912,7 +13381,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12948,7 +13417,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -12967,7 +13436,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -13137,7 +13606,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -13214,7 +13683,7 @@
                                      "https://media.rawg.io/media/screenshots/f47/f4771ed5ff28b92571017ac9958a1982.jpg"
                                  ],
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "a57952c9-0ada-4db2-8688-e65f5e69565a",
@@ -13897,6 +14366,25 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "becd279b-a125-4619-8a54-9a6089fb3c7f",
+                      "title":  "Timespinner",
+                      "tags":  "Metroidvania",
+                      "genre":  "Metroidvânia",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Timespinner(Metroidvania)",
+                      "description":  "Timespinner is a 2D Metroidvania about Lunais, a young woman who is stranded on a foreign world after the evil Lachiem Empire eradicated her clan. With the Timespinner destroyed and having no hope of returning to the past or her home world, she vows to get revenge on the Emperor himself.\nExplore a vast connected world with beautifully drawn pixel art environments. Travel through time to witness the barren present and the lush past of the planet of Lachiem. Collect elemental orbs and mix their po...",
+                      "cover":  "https://media.rawg.io/media/games/dcb/dcb20d80b922334d64623e566c91d878.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/10d/10dcc62cb25391e8cecbeb03a03466ee.jpg",
+                                     "https://media.rawg.io/media/screenshots/f14/f14ad56512493e5a2e3388e31c694b15.jpg",
+                                     "https://media.rawg.io/media/screenshots/8fe/8fe165f571aee604822e0d465cf0d1e2.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "c864b5cc-a669-4f7e-8976-06fefc1fb3f5",
                       "title":  "Tiny Thor",
                       "tags":  "plataforma2d",
@@ -13931,7 +14419,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -14175,7 +14663,24 @@
                                      "https://media.rawg.io/media/screenshots/aae/aaee2d143052bfafe7cae5806587485d.jpg"
                                  ],
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
+                  },
+                  {
+                      "id":  "ce035d5d-6709-45aa-ab56-63727733e027",
+                      "title":  "Trails in the Sky 2nd Chapter",
+                      "tags":  "Jrpg",
+                      "genre":  "RPG,RPG Tático e visual novel",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  true,
+                      "favorite":  false,
+                      "raw":  "Trails in the Sky 2nd Chapter(Jrpg)",
+                      "description":  "Turn the page on the explosive 2nd chapter of Nihon Falcom’s legendary Trails saga! Estelle Bright sets out on a new journey across Liberl to uncover the truth behind Joshua’s disappearance and defeat the sinister Ouroboros organization.",
+                      "cover":  "https://media.rawg.io/media/screenshots/2be/2be279f15824d0dfdb1c1499569e4e6f.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/2be/2be279f15824d0dfdb1c1499569e4e6f.jpg"
+                                 ]
                   },
                   {
                       "id":  "645a5d95-05c3-4aee-b268-bba99e94ee61",
@@ -14288,7 +14793,7 @@
                       "nintendo":  false,
                       "favorite":  false,
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "4aa04c1a-18c3-4576-9a95-89df63b6d6ca",
@@ -14306,7 +14811,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -14401,8 +14906,27 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
+                  },
+                  {
+                      "id":  "995df7c8-b59d-429c-b9b6-01bd767bf4d2",
+                      "title":  "UFO 50",
+                      "tags":  "Coleção de jogos 8bits",
+                      "genre":  "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+                      "multiplayer":  true,
+                      "nintendo":  false,
+                      "ptBr":  true,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "UFO 50(Coleção de jogos 8bits)",
+                      "description":  "UFO 50 is a collection of 50 single and multiplayer games from the creators of Spelunky, Downwell, and Catacomb Kids. Explore a variety of genres, from platformers and shoot \u0027em ups to puzzle games, roguelites, and RPGs. Our goal is to combine a familiar 8-bit aesthetic with new ideas and modern game design.\n50 BRAND NEW GAMES - These are NOT minigames or microgames! Although the size of each game varies, every one is a complete experience with its own title screen, intro, and ending. Some are s...",
+                      "cover":  "https://media.rawg.io/media/games/97b/97b10e571d27025af0c25263d8e75061.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/0ee/0ee712b11af78e98029c6ddf67308fa6.jpg",
+                                     "https://media.rawg.io/media/screenshots/4ca/4ca8ee891eae340c51111eca678d09dd.jpg",
+                                     "https://media.rawg.io/media/screenshots/3c7/3c7b54e690d94fd5804c5b598a5a70cf.jpg"
+                                 ]
                   },
                   {
                       "id":  "fe12cbac-e206-4ddc-a7f9-3142ef880957",
@@ -14454,11 +14978,11 @@
                                      "https://media.rawg.io/media/screenshots/eb8/eb86db785ad0398aaa65914aba0221bd.jpg"
                                  ],
                       "genre":  "Metroidvânia",
-                      "raw":  "Ultros (metroidvania)",
+                      "raw":  "Ultros(metroidvania)",
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -14728,6 +15252,25 @@
                       "traducao":  false
                   },
                   {
+                      "id":  "3b6cc339-8914-4fde-81a1-09d847588c96",
+                      "title":  "Wanderstop",
+                      "tags":  "Fazendinha",
+                      "genre":  "Simulador,jogo de criação,Fazenda e cozy games",
+                      "multiplayer":  false,
+                      "nintendo":  false,
+                      "ptBr":  false,
+                      "traducao":  false,
+                      "favorite":  false,
+                      "raw":  "Wanderstop(Fazendinha)",
+                      "description":  "Wanderstop is a narrative-centric cozy game about change and tea. Playing as a fallen fighter named Alta, you’ll manage a tea shop within a magical forest and tend to the customers who pass through. But Alta does not want to be here. And if she gets her way, the tea shop will be nothing but a brief and painful memory.\nWanderstop is a tea shop management ritual. Grow and harvest the ingredients needed for tea, and then mix them together in an unusual tea-making contraption. Along the way, speak w...",
+                      "cover":  "https://media.rawg.io/media/games/bdd/bdd27a940c8a09e68044689fa856884d.jpg",
+                      "images":  [
+                                     "https://media.rawg.io/media/screenshots/8c7/8c7962d0ddd315fb54c78eff458f41bb.jpg",
+                                     "https://media.rawg.io/media/screenshots/0a6/0a648197c210c1272c9ead1aadc2d9df.jpg",
+                                     "https://media.rawg.io/media/screenshots/04d/04ddc842fde992b78ece7ddf8d1e2888.jpg"
+                                 ]
+                  },
+                  {
                       "id":  "ebd6d560-4847-4351-897c-302352154a1e",
                       "title":  "Warframe",
                       "tags":  "tiro",
@@ -14762,7 +15305,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -14781,7 +15324,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -14912,7 +15455,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -15064,7 +15607,7 @@
                       "multiplayer":  true,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -15291,7 +15834,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -15310,7 +15853,7 @@
                       "multiplayer":  false,
                       "nintendo":  false,
                       "favorite":  false,
-                      "ptBr":  false,
+                      "ptBr":  true,
                       "traducao":  false
                   },
                   {
@@ -15404,7 +15947,7 @@
                       "nintendo":  false,
                       "favorite":  false,
                       "ptBr":  false,
-                      "traducao":  false
+                      "traducao":  true
                   },
                   {
                       "id":  "5736b0d3-1515-42ea-b330-934408570802",
@@ -15484,7 +16027,7 @@
                   }
               ],
     "title":  "Jogos bons para Nintendo Switch",
-    "version":  "v5-2026-06-30",
+    "version":  "v6-2026-09-02",
     "genres":  [
                    "Briga de rua, Runandgun",
                    "Corrida",
