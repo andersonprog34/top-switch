@@ -1,4 +1,4 @@
-const CACHE = "switch-games-v2";
+const CACHE = "switch-games-v6";
 const ASSETS = [
   "/",
   "/index.html",

@@ -605,6 +605,24 @@ body.light-theme .card-favorite {
   border-style: solid;
 }
 
+.genre-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.btn-remove {
+  background: transparent;
+  border: 1px solid rgba(255, 68, 102, 0.35);
+  color: #ff6688;
+}
+
+.btn-remove:hover {
+  background: rgba(255, 68, 102, 0.15);
+  border-color: rgba(255, 68, 102, 0.6);
+}
+
 .btn-sm {
   padding: 0.35rem 0.65rem;
   font-size: 0.78rem;

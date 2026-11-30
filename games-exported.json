@@ -34,7 +34,7 @@
       "raw": "1000xResist(Jogo bom narrativo)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -53,7 +53,7 @@
       "raw": "13 Sentinel(Tactic /visual novel)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -147,7 +147,7 @@
       "raw": "9 Years of Shadows(metroidvania)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -261,7 +261,7 @@
       "raw": "ACE COMBAT 7: SKIES UNKNOWN(Simulador/Arcade de avião)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -280,7 +280,7 @@
       "raw": "Actraiser Renaissance(Plataforma 2d)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -335,7 +335,7 @@
       "raw": "Afterimage(metroidvania(recomendado))",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -414,6 +414,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "8b414d73-6945-439c-a30b-d407ebae0314",
+      "title": "Alice: Madness Returns",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Alice: Madness Returns",
+      "description": "This sequel to American McGee's Alice follows the protagonist, Alice Lidell, as she returns to the dark world of her subconsciousness, the nightmarish version of Lewis Carrol’s Wonderland. After she was released from the psychiatric asylum, Alice moved to the orphanage, where she’s being treated with the use of hypnosis. It doesn't stop her from descending again into the grotesque realm of disturbing visuals, creepy music, and absurdist logic. She will again meet the Cheshire Cat, the Mad Hatter...",
+      "cover": "https://media.rawg.io/media/games/0b5/0b5410b1e4b3fb72696dcefbf4f1cf40.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/ee2/ee291030b166669a359ea3ec4c80bd69.jpg",
+        "https://media.rawg.io/media/screenshots/621/621c1ce1a65bf90a954aa39f42fa9b9b.jpg",
+        "https://media.rawg.io/media/screenshots/49c/49c277c484e0bb377a04547ca503f6b9.jpg"
+      ]
     },
     {
       "id": "298cd04e-1801-4945-b32a-67269e7b474a",
@@ -530,6 +549,24 @@
       "traducao": false
     },
     {
+      "id": "c648f5f9-e6b4-46e3-b162-60e6d5b868c2",
+      "title": "Another Eden Begins",
+      "tags": "Jrpg",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": true,
+      "raw": "Another Eden Begins(Jrpg)",
+      "description": "Embark on a journey beyond time and space.\nTo save our lost future.\nBefore the darkness of time falls upon us all...\nScenario: Masato Kato\nMain Theme: Yasunori Mitsuda\nAcclaimed creators from a number of well-known and popular series have come together to bring an exciting and epic RPG to the smartphone.\nGame Overview\n・An unprecedented amount of content in the smartphone game world.\n・Single Player Large Scale RPG.\n・From master story writer Masato Kato, an epic story crossing the Antiquity, Prese...",
+      "cover": "https://media.rawg.io/media/screenshots/ac4/ac437119cbad65f38d955b355a3c8d97.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/609/609ce8615c88087a7bbb55f9b0eff593_lc8NNyl.jpg",
+        "https://media.rawg.io/media/screenshots/596/5962be9f3f5819c09048ba213eb8680e.jpg"
+      ]
+    },
+    {
       "id": "8fc10702-a385-48c0-810c-a45bb5f003b5",
       "title": "Antonblast",
       "tags": "pizza tower like",
@@ -555,7 +592,7 @@
       "genre": "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
       "multiplayer": false,
       "nintendo": true,
-      "favorite": false,
+      "favorite": true,
       "raw": "Apollo Justice: Ace Attorney Trilogy(Jogo de advogado - Visual Novel)",
       "description": "Apollo Justice's Legal Journey Begins Anew!\nJoin rookie attorney Apollo Justice and his mentor, the legendary Phoenix Wright, in this collection of 3 games! This title features the 14 episodes of \"Apollo Justice: Ace Attorney\", \"Phoenix Wright: Ace Attorney - Dual Destinies\", and \"Phoenix Wright: Ace Attorney - Spirit of Justice\", and the 2 previously DLC-only Special Episodes for a total of 16 episodes!\nAlso included is a mountain of extra goodies that's sure to satisfy any Ace Attorney fan!\nOr...",
       "cover": "https://media.rawg.io/media/screenshots/914/9142baa06b2ac605531b927dc0f51e94.jpg",
@@ -770,7 +807,7 @@
       "raw": "Astral Ascent(Roguelike)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -792,6 +829,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "3cf5a0b7-0d4d-4b47-af13-7293496b273f",
+      "title": "Asura's Wrath",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Asura's Wrath",
+      "description": "Once a revered deity, Asura was betrayed by his fellow gods and stripped of all his powers. Consumed by anger at the injustice he has suffered and swearing vengeance, Asura discovers he can use this fury to his advantage and turn it against his enemies. By channelling his inner rage, Asura is now able to unleash devastating attacks and wreak havoc as he battles against the deities who have wronged him and their earthly forces. Inspired by episodic dramas, Asura's Wrath will be split into distinc...",
+      "cover": "https://media.rawg.io/media/games/438/438c07ddb573d47f1c50e2ca1859982f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/378/3780eae445176fb1af2294a256de3163.jpg",
+        "https://media.rawg.io/media/screenshots/e21/e217889ab38ffdf8deacb9667ca7655d.jpg",
+        "https://media.rawg.io/media/screenshots/7f2/7f2331614feeaacc106a4d6f4f2d2267.jpg"
+      ]
     },
     {
       "id": "386fbea4-a05a-4bc3-9772-8fccc878a21e",
@@ -868,6 +924,25 @@
       ],
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "3aaf6fd5-cf75-41fe-9e20-f8617cbdec7e",
+      "title": "Atelier Sophie: The Alchemist of the Mysterious Book DX",
+      "tags": "Jrpg",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "Atelier Sophie: The Alchemist of the Mysterious Book DX(Jrpg)",
+      "description": "17th in the Atelier series.\nThe budding alchemist Sophie of Kirchen Bell meets the Mysterious Book, Plachta, and embarks on a wonderful adventure of fulfilling dreams.",
+      "cover": "https://media.rawg.io/media/games/45d/45d0d3ba87473bf419389d388f82bb8f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/d69/d696d122eba054af3398683dfbb9cd43.jpg",
+        "https://media.rawg.io/media/screenshots/63d/63d6fb77016e6d4050f95111f72b6061.jpg",
+        "https://media.rawg.io/media/screenshots/13e/13edf967eca10037b7d9a1147dfa0415.jpg"
+      ]
     },
     {
       "id": "c37ae240-4bc4-42e3-9c87-128fed74690b",
@@ -1001,6 +1076,25 @@
       "traducao": false
     },
     {
+      "id": "0a083519-2822-4d89-8f18-2b857b8410ad",
+      "title": "Balatro",
+      "tags": "Rogue like de poker",
+      "genre": "Rogue Like",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Balatro(Rogue like de poker)",
+      "description": "Balatro is a poker-inspired roguelike deck builder all about creating powerful synergies and winning big.\nCombine valid poker hands with unique Joker cards in order to create varied synergies and builds. Earn enough chips to beat devious blinds, all while uncovering hidden bonus hands and decks as you progress. You’re going to need every edge you can get in order to reach the boss blind, beat the final ante and secure victory.\nThe definitive poker roguelike experience.\nEndless possibilities - ev...",
+      "cover": "https://media.rawg.io/media/games/821/821a40bd0cc0ac7dfb3fe97a7878dc1f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/8b1/8b1baae036eda9b4a6689e3afe6a1ef8.jpg",
+        "https://media.rawg.io/media/screenshots/b26/b269f19a9659ed176437af3a5be4deb2.jpg",
+        "https://media.rawg.io/media/screenshots/859/859bfa38f5d3c59218aee370110e7115.jpg"
+      ]
+    },
+    {
       "id": "e6702834-0141-4466-bda7-dbff0c850e61",
       "title": "Ball x Pit",
       "tags": "Estilo Arkanoid e Vampire survivors",
@@ -1018,6 +1112,23 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "6a5f3e3e-da64-4cc5-a87e-6ead57a82e40",
+      "title": "Banjo Kazooie: Nuts & bolts",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Banjo Kazooie: Nuts & bolts",
+      "description": "Jogo de Nintendo Switch.",
+      "cover": "https://tse1.mm.bing.net/th/id/OIP.8lPOdBrpUzgXSoSHhXYLGwHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "images": [
+        "https://www.gamespot.com/a/uploads/original/gamespot/images/2008/255/900941-935846_20080911_002.jpg"
+      ]
     },
     {
       "id": "d5f15ca4-0c87-4f7a-9fde-f26a637eba90",
@@ -1053,7 +1164,7 @@
       "raw": "Baten Kaitos I & II HD Remaster(Jrpg)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -1317,7 +1428,7 @@
       "raw": "Bioshock 2(Fps)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -1339,6 +1450,25 @@
       ],
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "4b268b30-98ba-498d-9c7f-8172f07731ce",
+      "title": "Black",
+      "tags": "Tiro",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Black(Tiro)",
+      "description": "Join the world’s most brutal and enigmatic strike force. The BLACK™ tactical squad operates under the cloak of complete anonymity and deniability to protect the U.S. from threats foreign and domestic. It answers to no one, allowing it to carry out covert operations around the globe. From manipulating politicians to controlling intelligence networks and militaries, BLACK operatives are trained at the highest level in psychological warfare, espionage, and lethal combat. Go deep into the world of c...",
+      "cover": "https://media.rawg.io/media/games/7fe/7fee01c7f226292be9a27cdc45ee3691.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/927/927c8c775abbf76b1dd834c6c7197e24.jpeg",
+        "https://media.rawg.io/media/screenshots/91b/91b5e9e3297997a5349f2b091ce7be91.jpeg",
+        "https://media.rawg.io/media/screenshots/b3d/b3d3e8ec21126056129254884152a502.jpg"
+      ]
     },
     {
       "id": "3f8f92f5-f61a-4e4d-b047-bcba56ce8e48",
@@ -1431,7 +1561,7 @@
       "raw": "BlazBlue Entropy Effect(Rogue like)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -1491,6 +1621,25 @@
       "traducao": false
     },
     {
+      "id": "c5dd1681-04ba-4d72-af5f-385638645c05",
+      "title": "Bloody Roar: Extreme",
+      "tags": "Luta",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Bloody Roar: Extreme(Luta)",
+      "description": "Bloody Roar Extreme, or Bloody Roar: Primal Fury as it is known outside of its Japan release for the GameCube, is a fighting game developed by Eighting released in 2002 for the Nintendo GameCube. It was later ported to the Microsoft Xbox under the original moniker of Bloody Roar Extreme in 2003.",
+      "cover": "https://media.rawg.io/media/games/84f/84fd7d96eec5105057055a51958a2495.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/a2b/a2b698eb6ad0498893709a2c94b02db2.jpg",
+        "https://media.rawg.io/media/screenshots/e40/e400e562e9ba3994ccee0f7b804d87e6.jpg",
+        "https://media.rawg.io/media/screenshots/b60/b605062538de48eb70f9ed966b339a37.jpg"
+      ]
+    },
+    {
       "id": "d0241c04-6214-4265-ad92-044470060737",
       "title": "Bloomtown: A Different Story",
       "tags": "Jrpg",
@@ -1546,6 +1695,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "941aa380-b049-4946-9abd-6cbec1deeaf1",
+      "title": "Blue Dragon",
+      "tags": "Jrpg",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Blue Dragon(Jrpg)",
+      "description": "Hironobu Sakaguchi, the Father of the Final Fantasy series, and Artoon present the world of Blue Dragon on Xbox 360. Featuring the character design of Akira Toriyama, the Father of \"Dragon Ball Z\", and music by Nobuo Uematsu, the composer for Final Fantasy, Blue Dragon is an epic role-playing game (RPG) centered on five youngsters who possess miraculous strength and magical power to control shadow creatures that mirror the actions of their masters.",
+      "cover": "https://media.rawg.io/media/games/42a/42aec355fc6a797a5da14fa09739da4e.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/62b/62bfa18b64c5101077a15ef99b8cfe1c.jpg",
+        "https://media.rawg.io/media/screenshots/07e/07ee05c28207b233792b39291f5d0d8a.jpg",
+        "https://media.rawg.io/media/screenshots/057/057ddf4bde466b61a8b563bdf527f58b.jpg"
+      ]
     },
     {
       "id": "1a8e79cd-492b-4f21-9e7c-41b1e4ae4881",
@@ -1800,7 +1968,7 @@
       "genre": "Plataforma,Ação,Aventura",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Bubsy 4D(Plataforma 3d)",
       "description": "Jogo de Nintendo Switch. Plataforma 3d",
       "cover": "https://www.nintendo-town.fr/wp-content/uploads/2025/08/Bubsy-4D.jpg",
@@ -1845,6 +2013,44 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "4fc9c10e-c330-492b-8b4e-9c5e579add7a",
+      "title": "Bully: Anniversary Edition",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Bully: Anniversary Edition",
+      "description": "***PLEASE NOTE: This game is officially supported on the following devices only: iPhone 5, 5s, 5c, 6, 6s, 6 Plus, SE, 7, 7 Plus, iPod Touch 6th Gen, iPad Mini 2, 3 & 4, iPad 4th Gen, iPad Air 1 & 2, and iPad Pro.***\nThe Rockstar Games tradition of groundbreaking, original gameplay and humorous tongue-in-cheek storytelling invades the schoolyard in Bully: Anniversary Edition. As mischievous 15-year-old Jimmy Hopkins you’ll navigate the social hierarchy of the corrupt and crumbling prep school, Bu...",
+      "cover": "https://media.rawg.io/media/games/5bc/5bcfcafffbd3085c62cc712b5b5f4b88.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/160/1607c0b8fedfbc45f6263589a85f33ea.jpg",
+        "https://media.rawg.io/media/screenshots/4d5/4d53ab4357f6fdf496ac309e27f8be3a.jpg",
+        "https://media.rawg.io/media/screenshots/4f4/4f40a250d1c21984d08426aaee6fe427.jpg"
+      ]
+    },
+    {
+      "id": "d7c2dee9-78ba-4e2b-9043-107d2bac9c89",
+      "title": "Burnout 3: Takedown",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Burnout 3: Takedown",
+      "description": "Burnout 3 takes the hit series even further, now featuring a unique \"crash and burn\" racing concept and a one-of-a-kind special effects engine that delivers spectacular visuals. The intensity heats up as players race, and often crash, their way through oncoming traffic in an attempt to claim the top spot. Boasting multiple single-player, multiplayer and online crash and race modes, Burnout 3 offers players the opportunity to race through busy city streets and be rewarded for taking risks that re...",
+      "cover": "https://media.rawg.io/media/games/364/3642f0c38a105c8750c4b48097effc15.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/459/4591df2bffb56882733b67351c68a040.jpg",
+        "https://media.rawg.io/media/screenshots/3b8/3b8c030f3e2b7d6350c12dd0d979288e_rPkVIYz.jpg",
+        "https://media.rawg.io/media/screenshots/b71/b712c1d191d8cc741f40815b9ebc08e0.jpg"
+      ]
     },
     {
       "id": "f321a1b8-355c-4231-aea0-157ce442e8d0",
@@ -1899,9 +2105,47 @@
       "raw": "Cadence of hyrule(Ritmo)",
       "multiplayer": false,
       "nintendo": true,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "f8ebf1d1-0819-42c7-ba56-006ffacc6c5e",
+      "title": "Call of Duty 4: Modern Warfare",
+      "tags": "FPS",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Call of Duty 4: Modern Warfare(FPS)",
+      "description": "The fourth installment of a popular series, Call of Duty 4: Modern Warfare is split into two different, gameplay-wise, parts. The single-player campaign invites players to go through the episodic story, where players control six different characters. And even though the stories are taking place in different locations, the events of the campaign are happening simultaneously, creating the sense of urgency and painting a large-scale picture of the events.\nMultiplayer side of things in the Call of ...",
+      "cover": "https://media.rawg.io/media/games/9fb/9fbaea2168caea1f806546dfdaaeb1da.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/e8e/e8e92ec1aff7d7767662614d6b47e1c6.jpg",
+        "https://media.rawg.io/media/screenshots/3a7/3a716eecfb1b6cbc85d90c36534177a4.jpg",
+        "https://media.rawg.io/media/screenshots/982/982c8f523d6d83159f6b9bbca20665d5.jpg"
+      ]
+    },
+    {
+      "id": "619764fc-1190-4c2a-ba9e-326df5641adf",
+      "title": "Call of Duty: Black Ops II",
+      "tags": "FPS",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Call of Duty: Black Ops II(FPS)",
+      "description": "Call of Duty: Black Ops II is a first-person shooter, a direct sequel to Call of Duty: Black Ops that features its protagonists. The story is divided into two time periods. It starts in 1986 with Alex Mason that has to return to work after his retirement to catch Raul Menendez, responsible for multiple crimes. The second storyline takes place in 2025; you play as David, Mason’s son, who also needs to find Menendez who sparks the second Cold War. The game has several endings depending on your act...",
+      "cover": "https://media.rawg.io/media/games/8ee/8eed88e297441ef9202b5d1d35d7d86f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c5c/c5c52956aaa535f92067f8dbb94ed792.jpg",
+        "https://media.rawg.io/media/screenshots/898/898c3ea7d05d437208adf5c7098b87d4.jpg",
+        "https://media.rawg.io/media/screenshots/490/490cd725bd80c0bc2359a0405ee21213.jpg"
+      ]
     },
     {
       "id": "bf9ba44b-f728-4c89-982c-2eec2b600ee9",
@@ -1968,8 +2212,8 @@
       "multiplayer": true,
       "nintendo": false,
       "ptBr": false,
-      "traducao": false,
-      "favorite": false,
+      "traducao": true,
+      "favorite": true,
       "raw": "Captain Tsubasa 2: World fighters(Futebol)",
       "description": "Jogo de Nintendo Switch. Futebol",
       "cover": "https://cogconnected.com/wp-content/uploads/2026/08/CAPTAIN-TSUBASA-2-WORLD-FIGHTERS-Featured.jpg",
@@ -2088,26 +2332,64 @@
       "nintendo": false,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
-      "id": "2d8a24f4-2acd-4dd3-a7b5-5e0bbb80a2e0",
-      "title": "Castlevania Dominus Collection",
-      "tags": "metroidvania",
-      "cover": "https://media.rawg.io/media/screenshots/f7b/f7bf7af66e5e5b32931dc57173a1e560.jpg",
-      "description": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS",
-      "images": [
-        "https://media.rawg.io/media/screenshots/2d7/2d74d243f06e83e51905d444a1a95df3.jpg",
-        "https://media.rawg.io/media/screenshots/e05/e05570b7685d3731270d9a594e1af4f6.jpg",
-        "https://media.rawg.io/media/screenshots/820/820c23d7636dfefedeef3c8ff6a5f90c.jpg"
-      ],
-      "genre": "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
-      "raw": "Castlevania Dominus Collection",
+      "id": "33d4502d-68c8-4323-805c-697b109f0f10",
+      "title": "Castlevania: Belmont's Curse",
+      "tags": "Metroidvania",
+      "genre": "Metroidvânia",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Castlevania: Belmont's Curse(Metroidvania)",
+      "description": "Jogo de Nintendo Switch. Metroidvania",
+      "cover": "https://media.rawg.io/media/games/429/42928697eb80feb13e6087170a10565a.jpeg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/4cc/4cc5771a85434a6cae4035f1962a5e78.jpg",
+        "https://media.rawg.io/media/screenshots/648/6487041a7d8c038be55e242dcb4aeb70.jpg",
+        "https://media.rawg.io/media/screenshots/4ad/4adc9a65918d5a697f4c5448d6215fed.jpg"
+      ]
+    },
+    {
+      "id": "01aa2eb4-e070-49ab-94b4-47f47d6da724",
+      "title": "Castlevania: Curse of Darkness",
+      "tags": "Metroidvania 3d",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": false,
+      "favorite": false,
+      "raw": "Castlevania: Curse of Darkness(Metroidvania 3d)",
+      "description": "The legendary Castlevania series returns with a new story and a new hero. Hector, one of two Devil Forgemasters who once trained under Dracula, has fled Vallachia disillusioned with the ideals of his mentor. Now, three years after Dracula was defeated in battle at the hands of the Belmonts, Isaac – a former friend and fellow Devil Forgemaster suddenly reappears and orchestrates the execution of Hector's beloved. Fueled by revenge, Hector returns to Vallachia to confront Isaac. Use Devil Forgery ...",
+      "cover": "https://media.rawg.io/media/games/543/54378e2ea7d466fd6f210b6a4d52480e.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/357/357e2363ec947e7a68494492f1a0d0d1.jpg",
+        "https://media.rawg.io/media/screenshots/764/7648df7e3b21db68efc34c44173871c5.jpg",
+        "https://media.rawg.io/media/screenshots/f0f/f0fdfe70658259d17e6e27e44292b2b8.jpg"
+      ]
+    },
+    {
+      "id": "99053702-8c99-4b0f-a706-5969ef640ea9",
+      "title": "Castlevania: Lords of Shadow",
+      "tags": "Hack 'n Slash",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Castlevania: Lords of Shadow(Hack 'n Slash)",
+      "description": "Castlevania: Lords of Shadow is a slasher game developed by MercurySteam. It is a reboot of the Castlevania game series.\n\n###Plot\nThe game takes place in a fantasy version of a middle age Europe. A member of the group of knights, calling themselves the Brotherhood of Light, defends common people from supernatural creatures. His wife was murdered by one of them, but her soul is trapped between the worlds. She comes back to her husband Gabriel and guides him to the God Masks that can bring her bac...",
+      "cover": "https://media.rawg.io/media/games/16d/16d7322b388ee408711e68f390afe5c0.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/d90/d90a0451b082a956800b828481021d33.jpg",
+        "https://media.rawg.io/media/screenshots/d20/d209420a012b8375a74ef1919be62336.jpg",
+        "https://media.rawg.io/media/screenshots/cb7/cb7d678fdfff01a24ba153b94753c0be.jpg"
+      ]
     },
     {
       "id": "cc14833b-46a9-4172-a70a-53acb3382dae",
@@ -2129,6 +2411,25 @@
       "traducao": false
     },
     {
+      "id": "291c1dc8-3c0b-4f4c-8d15-5e3febfb05b8",
+      "title": "Catherine: Full Body",
+      "tags": "",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "Catherine: Full Body",
+      "description": "Our indecisive protagonist, Vincent, has been with his long-time girlfriend, Katherine, for five years. But instead of taking the next step into marriage, Vincent finds himself in an affair with the provocative blonde bombshell, Catherine! Thrown into discord by his own infidelity, he finds solace in the innocent Rin – further complicating matters. Adding to Vincent’s dilemma, he begins having nightmares that force him to climb for his life... Will he survive the trials and tribulations of love,...",
+      "cover": "https://media.rawg.io/media/games/f55/f5532538a538a505204fd4f3f2b19c1c.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/70c/70ccb495ad7a024af8cdf7b3e9d6a444.jpg",
+        "https://media.rawg.io/media/screenshots/967/967d0243ec99120006a285f1811ae7b7.jpg",
+        "https://media.rawg.io/media/screenshots/8a9/8a940ead72672ea41382b1fb2def9a86.jpg"
+      ]
+    },
+    {
       "id": "b81c41cf-f122-495f-9c82-ae43f18ed581",
       "title": "Celeste",
       "tags": "Plataforma 2d",
@@ -2143,7 +2444,7 @@
       "raw": "Celeste(Plataforma 2d)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -2243,6 +2544,25 @@
       "traducao": false
     },
     {
+      "id": "9e9b4479-d86c-4989-907e-703c5d5e0122",
+      "title": "Cities: Skylines",
+      "tags": "Construir cidade",
+      "genre": "Simulador,jogo de criação,Fazenda e cozy games",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Cities: Skylines(Construir cidade)",
+      "description": "Cities: Skylines is a traditional city-building game, which allows players to experience urban planning in all aspects including zoning, road placement, transportation, taxation, and improvement of welfare. Therefore, within the game players are able to assume roles of city’s principal architect and mayor. The history of the city, in control of the player, begins with the 2-by-2 kilometers plot of land and a sum of money to start with. Players have to zone the city, build roads, explore the surr...",
+      "cover": "https://media.rawg.io/media/games/25c/25c4776ab5723d5d735d8bf617ca12d9.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c0c/c0c098666e5ee532a8b1459fce1b3a01.jpg",
+        "https://media.rawg.io/media/screenshots/702/7021e966d68ab8ccc76f859d30d925fe.jpg",
+        "https://media.rawg.io/media/screenshots/15d/15dc7309784c53b75ae05ec95c347d9e.jpg"
+      ]
+    },
+    {
       "id": "000d03dc-1c28-4c8f-b065-e7d374b7e1b4",
       "title": "Clive 'N' Wrench",
       "tags": "Plataforma 3d",
@@ -2278,7 +2598,7 @@
       "nintendo": true,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "658c9985-13a3-4dd7-960c-bd40ac2be669",
@@ -2365,7 +2685,7 @@
       "raw": "Contra: Operation Galuga(Run and Gun)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -2408,6 +2728,23 @@
       "traducao": false
     },
     {
+      "id": "1e592525-a18b-427d-aad6-ecea24a2010e",
+      "title": "COOKING MAMA: COOKSTAR",
+      "tags": "",
+      "genre": "Simulador,jogo de criação,Fazenda e cozy games",
+      "multiplayer": false,
+      "nintendo": true,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "COOKING MAMA: COOKSTAR",
+      "description": "Cooking Mama is back with their awesomest and funniest video game adventure ever. Cooking Mama: CookStar is a brand new Cooking Mama experience designed specifically for console. Cooking Mama: CookStar offers over 90 incredible new recipes for players to master. The menu ranges from classic Japanese recipes to the most delicious home cooking and the culinary soul comforts of today. Cooking Mama offers something for every taste. Not a carnivore? No problem! For the first time, Cooking Mama offers...",
+      "cover": "https://media.rawg.io/media/games/c0c/c0c0f7c060f126fab800767f30c9f56b.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/e3a/e3a7cf6aae47b0fb6834428e5a407eba.jpg"
+      ]
+    },
+    {
       "id": "9ed79d51-afd2-4d15-b4b1-0c14182843c5",
       "title": "Core Keeper",
       "tags": "",
@@ -2444,6 +2781,25 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "33880ec4-0ce4-4c39-85a8-f26f8024cf07",
+      "title": "Cosmic Star Heroine",
+      "tags": "Jrpg",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "Cosmic Star Heroine(Jrpg)",
+      "description": "Alyssa L'Salle was one of the top secret agents at the Agency of Peace & Intelligence on the Planet Araenu. But when she uncovers a horrible conspiracy, she has to go rogue in order to save the day! Can Alyssa save the galaxy when everyone (and everything) is out to stop her!\nFeatures:\nThe best of classic and modern RPGs!\nBrisk pacing that respects your time! Save anywhere!\nNo separate battle screen! Battles take place directly in the areas that you explore!\n2D visual style straight from the hei...",
+      "cover": "https://media.rawg.io/media/screenshots/0a4/0a431ea25af1c3602846bdc986420893.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/0a4/0a431ea25af1c3602846bdc986420893.jpg",
+        "https://media.rawg.io/media/screenshots/b63/b6314f9560f1a93b4ebdbecc1095ea0a.jpg",
+        "https://media.rawg.io/media/screenshots/1f4/1f4fe3415d5b006983026e0cbcd7cb87.jpg"
+      ]
     },
     {
       "id": "5d6257e1-e2e3-48de-8312-8290ab664e8e",
@@ -2536,7 +2892,7 @@
       "raw": "Croc: Legend of the Gobbos(Plataforma 3d)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -2824,6 +3180,25 @@
       "traducao": false
     },
     {
+      "id": "b79a3e70-6921-45a6-90e2-028d21925a2b",
+      "title": "Dante's Inferno",
+      "tags": "Estilo god of war",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Dante's Inferno(Estilo god of war)",
+      "description": "Dante's Inferno is a slasher role-playing game developed by Visceral game.\n\n###Plot\nThe game is loosely based on the Divine Comedy by Dante Alighieri. The players control Dante, a veteran of crusades, looks for his beloved Beatrice who got taken by Lucifer. As Dante descends deeper into Hell, he has to face more and more horrific creatures, his own sins and the dark history of his family.\n\n###Gameplay\nThe gameplay of Dante's Inferno is similar to most slayer games. The core mechanics of the genr...",
+      "cover": "https://media.rawg.io/media/games/cdd/cdd4b6cf03ac7ebf7460b0d82f9aaa09.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c38/c38b8ab7e88ae9112aa93a5c45c7ffb0.jpg",
+        "https://media.rawg.io/media/screenshots/0a9/0a941573086d6ce45ec49b58a73ba690.jpg",
+        "https://media.rawg.io/media/screenshots/114/114d75a41f8c798cdeee54543d7d1eaf.jpg"
+      ]
+    },
+    {
       "id": "a32f4b8d-0f31-46b8-9fe8-a5ad045e2526",
       "title": "Dark Souls: Remastered",
       "tags": "Soulslike",
@@ -2938,6 +3313,44 @@
       "traducao": false
     },
     {
+      "id": "2dd58bcf-3e8a-4ec7-8cb7-a6942ba2be34",
+      "title": "Dead Space 2 e 3",
+      "tags": "Terror",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Dead Space 2 e 3(Terror)",
+      "description": "Dead Space 2 is a third-person action shooter including both survival and horror elements. The game is a direct sequel to the first chapter of the Dead Space franchise. The game is set in the space environment of the future. The story of the second part begins in 2511, 3 years after the events held in the first game. The main character Isaac Clarke is awakened after 3-year coma (after the escape from Aegis VII) in an insane asylum in the Sprawl on Titan. A soon as the event pace raises and antag...",
+      "cover": "https://media.rawg.io/media/games/ae1/ae1518c3dc1e847344661905fd2a8d16.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/5f2/5f2777c85f5159f3fd68848a5cbb2ca5.jpg",
+        "https://media.rawg.io/media/screenshots/bae/bae74659183f7c68f8ae8fc6882cfd9e.jpg",
+        "https://media.rawg.io/media/screenshots/ede/ede0b120c94d32d76fdc63a865933325.jpg"
+      ]
+    },
+    {
+      "id": "6a84a29f-ad6c-4fee-a1cb-00d951ee3936",
+      "title": "Deadpool",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Deadpool",
+      "description": "Deadpool wants to be the main protagonist of the game developed by High Moon Studios and in order to make them develop the game, he plants explosives in the studio. Deadpool even hires Nolan North to voice the protagonist. After Deadpool receives the scenario from the studio, he finds it boring and edits it with a pencil. The game continues according to the edited scenario after this point.\n\nIt is a combination of action, hack & slash and a third-person shooter, where new hit combos are unlocked...",
+      "cover": "https://media.rawg.io/media/games/a2d/a2d80d32a35281c310a2b9d8cb02e5cf.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/bf7/bf77b3336299171374d64a5630d325c2.jpg",
+        "https://media.rawg.io/media/screenshots/2e9/2e9020c1098fc0c4f67e9c1af9b986ec.jpg",
+        "https://media.rawg.io/media/screenshots/ec0/ec06c45893fdd1e2551ffd6ab983213b.jpg"
+      ]
+    },
+    {
       "id": "61d749e5-9651-4bd2-883d-36163984520f",
       "title": "Death end re;Quest",
       "tags": "Jrpg",
@@ -3033,6 +3446,25 @@
       "traducao": false
     },
     {
+      "id": "cdd85aab-2254-49b3-8a97-a407cf2246f4",
+      "title": "DEF JAM",
+      "tags": "Luta",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "DEF JAM(Luta)",
+      "description": "DEF JAM: ICON™ features hip hop’s hottest music seamlessly infused into the world around you, the game’s environments pulsate, crumble, and explode to life with every bone-jarring beat. Time your attacks to the driving bass and use falling debris and exposed environmental hazards to pound your rivals.",
+      "cover": "https://media.rawg.io/media/screenshots/77d/77d970c796548d818a67273ba39cd93c.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/10d/10de23ec711d1a3e4943600d77f29a99.jpg",
+        "https://media.rawg.io/media/screenshots/e53/e5310450080cf330755a3ca343ebe372.jpg",
+        "https://media.rawg.io/media/screenshots/a75/a75c8aa3e96f3f9579fae0a047e970a4.jpg"
+      ]
+    },
+    {
       "id": "04fa542d-fd2b-41e8-9d3e-fe3517fecfc6",
       "title": "Deltarune: Chapter 1,2,3,4",
       "tags": "Criador de undertale",
@@ -3107,6 +3539,44 @@
       "traducao": false
     },
     {
+      "id": "9a64d395-6074-4f5b-8ece-4c5c150824d8",
+      "title": "Deus Ex: Human Revolution",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Deus Ex: Human Revolution",
+      "description": "Deus Ex: Human Revolution is the third entry in the franchise and takes part as a prequel to the original Deus Ex. To save his life, Adam Jensen, a former SWAT officer must fill his body with augmentations. Humanity has battled any threat to it and now live in a cyberpunk world of future. When a new form of augmentations must be revealed, Sarif Industries is attacked by the group called the Tyrants. When Adam tries to save the facility, group leader Namir heavily wounds Jensen and kills Megan Re...",
+      "cover": "https://media.rawg.io/media/games/81e/81e6c6819d4322caf375b6735c3043ec.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/85b/85bca895cfbcbb838dd7fa46b6403ad5.jpg",
+        "https://media.rawg.io/media/screenshots/e49/e49dc16359f69b8d0c68d799a87cce21.jpg",
+        "https://media.rawg.io/media/screenshots/d3c/d3c31b25f48a37c327973184e521ed0c.jpg"
+      ]
+    },
+    {
+      "id": "6a45163d-3857-4926-9f9d-be3e0dffee9b",
+      "title": "Devil may cry 1,2,3 HD",
+      "tags": "Dmc 1,2 e 3 Hd",
+      "genre": "Souls like e Hack n Slash",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Devil may cry 1,2,3 HD(Dmc 1,2 e 3 Hd)",
+      "description": "Debuting in 2001, Devil May Cry® is the game that redefined the action genre with its stylish combo system and over-the-top, non-stop action. Wielding twin handguns and a demonic blade, the iconic white-haired devil hunter Dante slashes through legions of monstrous minions in a battle to save humanity from utter damnation.",
+      "cover": "https://media.rawg.io/media/games/c98/c980484ebd10882788fc5e8fbabefbef.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/f5b/f5bbd8d7046950be2224a3efabccf993.jpg",
+        "https://media.rawg.io/media/screenshots/d2d/d2db48caeca113e626a5b3b3211651c6.jpg",
+        "https://media.rawg.io/media/screenshots/1ec/1ecfa90f69c2f2c4cdcfde4395a812ac.jpg"
+      ]
+    },
+    {
       "id": "3b774cfb-f0eb-490b-bebb-3189a0949488",
       "title": "Diesel Legacy: The Brazen Age",
       "tags": "luta 2vs 2",
@@ -3151,7 +3621,7 @@
       "genre": "RPG,RPG Tático e visual novel",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Digimon Story Time Stranger(Jrpg)",
       "description": "Digimon Story Time Stranger , is an RPG with monster-taming elements that explores the deep bond between humans and Digimon in an epic story that unravels the mystery of the world’s collapse.\n\nEmbark on an adventure that spans across the human world and and Digital World , collecting and raising a diverse array of Digimon to fight in turn-based battles.",
       "cover": "https://media.rawg.io/media/screenshots/b35/b35044d100f6db9fe44723ac20635242.jpg",
@@ -3178,7 +3648,7 @@
       "raw": "Digimon Survive(Visual novel/Tactics)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -3197,7 +3667,7 @@
       "raw": "Disney Dreamlight Valley(fazenda)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -3274,6 +3744,25 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "d5e473a9-a442-454d-8886-0b06d51d6dc5",
+      "title": "DmC: Devil May Cry",
+      "tags": "Hack 'n Slash",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "DmC: Devil May Cry(Hack 'n Slash)",
+      "description": "DMC: Devil May Cry is a hack-and-slash adventure game, the fifth installment in Capcom’s Devil May Cry franchise and reboot of the series. This is the first game in the series not developed by Capcom, but rather by English studio Team Ninja. Concerning story, the game is connected to the previous game and changes the cast of characters and even Dante’s (the series main protagonist) iconic appearance (which was met with indignation from the series fans at the time). The game’s story is notable fo...",
+      "cover": "https://media.rawg.io/media/games/295/295eb868c241e6ad32ac033b8e6a2ede.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/d3c/d3c3fac22438f6f5c659b67fe0b792b5.jpg",
+        "https://media.rawg.io/media/screenshots/ffb/ffb0bc43e60afabcd9f99d5aa91caae5.jpg",
+        "https://media.rawg.io/media/screenshots/34b/34b538f0b1e59e37931f690f1cb0a6fc.jpg"
+      ]
     },
     {
       "id": "b4c131c9-b2f3-4e18-a1e8-bc73a4dc7212",
@@ -3366,7 +3855,7 @@
       "raw": "Doom Eternal(FPS)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -3483,6 +3972,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "5e7a36fa-4f27-46b7-829d-73e40fbd5d79",
+      "title": "Dragon Ball Z: Budokai Tenkaichi 3",
+      "tags": "Luta",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Dragon Ball Z: Budokai Tenkaichi 3(Luta)",
+      "description": "Dragon Ball Z: Budokai Tenkaichi 3 offers online multiplayer play, more\nthan 150 playable characters, more than 30 battle stages, and upgraded\nshading techniques providing enhanced and devastating effects.\nFurthermore, the Wii control system has been fine-tuned, allowing\nplayers to easily direct characters, mimic their favourite DBZ moves,\nand execute explosive attacks.",
+      "cover": "https://media.rawg.io/media/screenshots/bc9/bc9943e7402b865fbe00a27208b6a5a4.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/b24/b243dfd39c6894f598e4b92415476fd9.jpg",
+        "https://media.rawg.io/media/screenshots/abc/abcac9b0cd7d62ad12e7d55ee750625f.jpg",
+        "https://media.rawg.io/media/screenshots/ecf/ecfaedf779591de2053452c70eb1a6f2.jpg"
+      ]
     },
     {
       "id": "d0c7d22b-e418-434c-9d09-7d4cfe88fd8b",
@@ -4097,7 +4605,7 @@
       "raw": "Everhood 2(Jrpg - Batalha ritimíca)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -4290,6 +4798,44 @@
       "traducao": true
     },
     {
+      "id": "c57ef411-e70a-408d-a77a-0019681ce764",
+      "title": "Far cry 3",
+      "tags": "Mundo aberto",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Far cry 3(Mundo aberto)",
+      "description": "Far Cry 3 is absolute madness. Being the third instalment of the franchise, it has a unique plot. Playing as Jason Brody, you will understand what it is like, to be a Rambo. Vacation on Rook Islands with your friends and family quickly turned into a complete nightmare after Vaas Montenegro kidnapping everyone from the party. Jason manages to escape the cruel pirate lord with a little help from a native supporter called Dennis. Now Brody has to save all his friends and get out of the island.\n\nT...",
+      "cover": "https://media.rawg.io/media/games/15c/15c95a4915f88a3e89c821526afe05fc.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/98e/98e4c2a0c3e84b3d2718f8801bba0fcc.jpg",
+        "https://media.rawg.io/media/screenshots/87e/87e9ca5542b3e8da43d488c9252e20fe.jpg",
+        "https://media.rawg.io/media/screenshots/0a9/0a9ff8bbfa49024159bcd884ce7128c3.jpg"
+      ]
+    },
+    {
+      "id": "b70adcad-1e06-4c41-8a0c-ac9f2dc9388e",
+      "title": "Far Cry 4",
+      "tags": "Mundo Aberto",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Far Cry 4(Mundo Aberto)",
+      "description": "Far Cry 4 is a first-person shooter, which inherits traditions of the original Far Cry franchise. However, the plot of the fourth chapter is unique and has no direct references to the previous games of the series. The story is now set in the Far East, where the new main character Ajay Gale joins the opposition fighting the dictatorship. The open world lets players explore the entire environment of Kyrat – a tiny fictional region hidden in towering Himalayas. Ajay as a Kyrati-American travels to ...",
+      "cover": "https://media.rawg.io/media/games/b39/b396dac1f3e0f538841aa0355dd066d3.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/62c/62c6f076bfb258f12e925ff12e56dad4.jpg",
+        "https://media.rawg.io/media/screenshots/a6e/a6e31bb99bdd48ee3e6cef291a053e6a.jpg",
+        "https://media.rawg.io/media/screenshots/8a1/8a160808e4bc188df008a6a6ac12ce22.jpg"
+      ]
+    },
+    {
       "id": "9b63d555-9eb4-4e44-b5ee-7cfe771b6bf1",
       "title": "Farmagia",
       "tags": "fazendinha com monstros",
@@ -4361,7 +4907,7 @@
       "raw": "Fatal Frame: Maiden of Black Water(Terror)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -4497,6 +5043,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "609718f6-da81-4954-882b-554fb2771863",
+      "title": "FINAL FANTASY IV: THE AFTER YEARS",
+      "tags": "JRPG",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "FINAL FANTASY IV: THE AFTER YEARS(JRPG)",
+      "description": "Now with a full 3-D remake, FINAL FANTASY IV: THE AFTER YEARS can now be played as never before on PC. Take part in the epic sequel that unfolds nearly two decades after the events of FINAL FANTASY IV. Classic characters make their return alongside several new heroes, such as Ceodore, son of Cecil and Rosa.\nStory : Seventeen years have passed since the war's end, and the son born to King Cecil and Queen Rosa of Baron has grown into a young man. Prince Ceodore has enlisted in the airship fleet kn...",
+      "cover": "https://media.rawg.io/media/screenshots/525/525b5da62342fa726bfe2820e8f93c09.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/fb1/fb11f756f35aa060ea59562bcc9547d4.jpg",
+        "https://media.rawg.io/media/screenshots/93f/93ff9efc1bec0f05cb4873e081931aed.jpg",
+        "https://media.rawg.io/media/screenshots/ada/adadb4b1c2e799541072fae3c7c4cbac.jpg"
+      ]
     },
     {
       "id": "da3142d2-d1aa-4e2b-bcd6-094372a7611d",
@@ -4645,6 +5210,44 @@
       "traducao": true
     },
     {
+      "id": "25655486-0404-4af3-9c7f-a1814674fdd6",
+      "title": "Final Fantasy XIII",
+      "tags": "Jrpg",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Final Fantasy XIII(Jrpg)",
+      "description": "FINAL FANTASY XIII is an action RPG with fast-paced combat, set in a science fictional world of the future. It's ruled by the Sanctum, a theocratic government, and a mechanical creature fal'Cie that has the power to make people its servants. You play as Lightning, a former soldier, who needs to save her sister Serah, who was marked by fal'Cie. She joins the resistance; however, they get marked by the creature too and have to fulfill its task to avoid death. \nThe key feature of the game is its co...",
+      "cover": "https://media.rawg.io/media/games/943/9432de383089b0a427a3cdf3687b2b73.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/12c/12c391cecafcfece2b6998a3e6ed6629.jpg",
+        "https://media.rawg.io/media/screenshots/db1/db16891bdb975a723c416db5ebf09fe8.jpg",
+        "https://media.rawg.io/media/screenshots/f3e/f3e55b3d9d21528960074fd4bada7d0c.jpg"
+      ]
+    },
+    {
+      "id": "ac4b3a4e-ddbd-4a2b-b71b-f6b46f5c4993",
+      "title": "Final Fantasy XIII-2",
+      "tags": "Jrpg",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Final Fantasy XIII-2(Jrpg)",
+      "description": "Final Fantasy XIII-2 is a Japanese role-playing game, a direct sequel to 2009 title Final Fantasy XIII and the third installment in Fabula Nova Crystallis subseries. \n\n###Plot \nThe game takes place three years after the event of the original game. Final Fantasy XIII’s main character Lightning, appears only as a supporting character, while the story follows her sister, Serah Farron, and a new character Noel Kreiss. \n\n###Gameplay \nThe gameplay is almost identical to that of the original game. The ...",
+      "cover": "https://media.rawg.io/media/games/c6f/c6fc62de480c614fed2b88df0155cdcd.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/aad/aadf6e0c720eeb63d3cf6e2307b21b3b.jpg",
+        "https://media.rawg.io/media/screenshots/141/14183ecf7b3a0c5d1437b5b9a986da78.jpg",
+        "https://media.rawg.io/media/screenshots/a74/a748aba993b3e119581d3c6102b2ebb5.jpg"
+      ]
+    },
+    {
       "id": "7f2be966-ac3c-4d5b-b43e-d902dac3fbfd",
       "title": "Final Vendetta",
       "tags": "briga de rua",
@@ -4791,6 +5394,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "5acc23c0-e865-47a4-8aa0-91d4c3e0fc0b",
+      "title": "Forza Horizon",
+      "tags": "Corrida mundo aberto",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Forza Horizon(Corrida mundo aberto)",
+      "description": "Forza Horizon is an open-world racing game developed by Playground Games exclusively for Xbox 360. It is the fifth installment in Forza franchise and the first game in Horizon subseries. \n\n### Plot and setting \nThe game takes place in the state of Colorado during fictional Horizon Festival, a huge street-racing event. The player chooses a character and participates in different activities throughout the festival. \n\n### Gameplay  \nIn contrast to previous Forza titles, the game lets players ...",
+      "cover": "https://media.rawg.io/media/games/994/99496806493c2f39b9f191923de2a63b.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/4f0/4f08c34cdee8f47944a169f80f34ebcd.jpg",
+        "https://media.rawg.io/media/screenshots/a23/a23b55359a952efd51025616e19820df.jpg",
+        "https://media.rawg.io/media/screenshots/623/6230ff9a1dfd3f6235687f13e752ba84.jpg"
+      ]
     },
     {
       "id": "fe2a6471-4332-4835-b848-bbfa0d4ebd5c",
@@ -5000,6 +5622,25 @@
       "traducao": false
     },
     {
+      "id": "5e9a4465-26ac-484e-b0a1-c928548b542e",
+      "title": "Gears of war 2",
+      "tags": "Tiro",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Gears of war 2(Tiro)",
+      "description": "Continuation of the history of Marcus Phoenix, a soldier guarding the exoplanet Sera. the game is also a representative of the genre of military sci-fi, gameplay, it's a third-person shooter from the same developers. The game is famous for its signature assault-rifle with a chainsaw attached.\n\nThe second part of the COG troops continues to fight against The Locust Horde, which wants to destroy all the cities of people on the planet. This time, the main events unfold in the territory of The Horde...",
+      "cover": "https://media.rawg.io/media/games/51b/51ba5f9b280c6fec71c293fe276e24ec.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/940/940af6bc2f8bf8a0aeea7f288a476ff9.jpg",
+        "https://media.rawg.io/media/screenshots/8f6/8f682abd336569c58d30989521d99f4e.jpg",
+        "https://media.rawg.io/media/screenshots/c17/c17e3e8695eb57d2842c8ae740a2f395.jpg"
+      ]
+    },
+    {
       "id": "a6ff8b36-0efe-489e-9388-0603fcabca28",
       "title": "Gex trilogy",
       "tags": "Plataforma",
@@ -5113,6 +5754,82 @@
       "traducao": false
     },
     {
+      "id": "402052bc-f8f4-4021-ac64-a7eabbf92f4f",
+      "title": "God of War I,II",
+      "tags": "Hack 'n Slash",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "God of War I,II(Hack 'n Slash)",
+      "description": "The second installment in the God of War franchise and exclusive for the Sony PlayStation 2 console. The game uses basics from the hack-and-slash genre, like its predecessor, and was developed by Santa Monica studio, which is a subsidiary of Sony Entertainment. The game is recognized as one of the best for the console from Sony and the best game in action genre in 2007. The game was released on Sony Playstation 2 already at the moment when the third version of the console was already selling for...",
+      "cover": "https://media.rawg.io/media/games/615/615e9fc0a325e0d87b84dad029b8b7b9.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/0f3/0f36aa71136875a52805a063541cbc11.jpg",
+        "https://media.rawg.io/media/screenshots/7af/7af5a9f0d0ef397e65172fa814e25f19.jpg",
+        "https://media.rawg.io/media/screenshots/505/505526a1edc024a4e0e7c65843690d76.jpg"
+      ]
+    },
+    {
+      "id": "751a54b8-96b2-4d37-bda2-e80d1cb65cb2",
+      "title": "Gran Turismo 3: A-Spec",
+      "tags": "Simulador de corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Gran Turismo 3: A-Spec(Simulador de corrida)",
+      "description": "Gran Turismo 3: A-Spec (グランツーリスモ3: A-spec Guran Tsūrisumo Surī A-supekku) is a 2001 racing game, the first in the Gran Turismo series released for the PlayStation 2.\n\nThe objective of the game is to win all the provided races, championships, complete license tests and achieve 100% game completion. Every 25% of the game completed results in the player being awarded a car as a special prize. For GT3, the Gran Turismo Mode (Simulation Mode in the North American version) has a reorganized layout, wi...",
+      "cover": "https://media.rawg.io/media/screenshots/86e/86ed1c2c2f1a05983ed6962dadc5bc55.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/002/002f606a877fe84ba7b8050f962aa6f6.jpg",
+        "https://media.rawg.io/media/screenshots/628/628e432bcbe4e3fffed2adb48fd3d17e.jpg",
+        "https://media.rawg.io/media/screenshots/86e/86ed1c2c2f1a05983ed6962dadc5bc55.jpg"
+      ]
+    },
+    {
+      "id": "b07d5c9d-e866-4cda-8706-cb2b5c98b463",
+      "title": "Grand Theft Auto IV",
+      "tags": "Mundo aberto",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Grand Theft Auto IV(Mundo aberto)",
+      "description": "Every crime story is a story of a search for success. The player will become Niko Bellic, immigrant arriving at the Liberty City to reunite with his cousin Roman and find the man that betrayed him and his army unit fifteen years prior to the events of the game. While protecting his cousin, Niko has to deal with loan sharks, Russian mobsters, and other gangs. After the third game, GTA brought more realism to the player, in order to make the city and its people look more believable. Street vendors...",
+      "cover": "https://media.rawg.io/media/games/4a0/4a0a1316102366260e6f38fd2a9cfdce.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/07f/07f7cf80741ff306e4eca982c3e64ac8.jpg",
+        "https://media.rawg.io/media/screenshots/fef/fefd51ec13aa33acbd796ef79bcef7cb.jpg",
+        "https://media.rawg.io/media/screenshots/b78/b78ffd258d5793be704c380e572748bc.jpg"
+      ]
+    },
+    {
+      "id": "54db5d2f-4160-44fd-898e-3b3e5f569290",
+      "title": "Grand Theft Auto V",
+      "tags": "Mundo aberto",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Grand Theft Auto V(Mundo aberto)",
+      "description": "Rockstar Games went bigger, since their previous installment of the series. You get the complicated and realistic world-building from Liberty City of GTA4 in the setting of lively and diverse Los Santos, from an old fan favorite GTA San Andreas. 561 different vehicles (including every transport you can operate) and the amount is rising with every update. \nSimultaneous storytelling from three unique perspectives: \nFollow Michael, ex-criminal living his life of leisure away from the past, Franklin...",
+      "cover": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/f95/f9518b1d99210c0cae21fc09e95b4e31.jpg",
+        "https://media.rawg.io/media/screenshots/a5c/a5c95ea539c87d5f538763e16e18fb99.jpg",
+        "https://media.rawg.io/media/screenshots/a7e/a7e990bc574f4d34e03b5926361d1ee7.jpg"
+      ]
+    },
+    {
       "id": "8f1f0af7-01fc-46d8-9b0f-970fcc232409",
       "title": "Grand Theft Auto: The Trilogy – The Definitive Edition",
       "tags": "Gta 3, Vice City e SanAndreas",
@@ -5163,6 +5880,25 @@
       "raw": "Graveyard Keeper(Fazendinha de cemiterio)",
       "description": "Graveyard Keeper is the most inaccurate medieval cemetery management sim of the year. Build & manage your own graveyard while finding shortcuts to cut costs, expand into entertainment with witch-burning festivals, and scare nearby villagers into attending church. This is a game of capitalism and doing whatever it takes to build a thriving business.\n\nFace ethical dilemmas. Do you really want to spend money on that proper hotdog meat for the festival when you have so many resources lying around?\n\n...",
       "cover": "https://media.rawg.io/media/screenshots/066/066eb1b7a3f332b8089645fbf8c3ebdc.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/f1e/f1e602597b3e812ce83222c93318329b.jpg",
+        "https://media.rawg.io/media/screenshots/90b/90b1570910eb0d9db4b30a02e01d84b2.jpg",
+        "https://media.rawg.io/media/screenshots/581/581da5f728b21c4534904701c0b3efaa.jpg"
+      ]
+    },
+    {
+      "id": "89416afa-8062-4ceb-afe1-f221ddb46a8f",
+      "title": "Graveyard Keeper 2",
+      "tags": "Criar e defender cemitério",
+      "genre": "Simulador,jogo de criação,Fazenda e cozy games",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Graveyard Keeper 2(Criar e defender cemitério)",
+      "description": "Graveyard Keeper is the most inaccurate medieval cemetery management sim of the year. Build & manage your own graveyard while finding shortcuts to cut costs, expand into entertainment with witch-burning festivals, and scare nearby villagers into attending church. This is a game of capitalism and doing whatever it takes to build a thriving business.\n\nFace ethical dilemmas. Do you really want to spend money on that proper hotdog meat for the festival when you have so many resources lying around?\n\n...",
+      "cover": "https://media.rawg.io/media/screenshots/581/581da5f728b21c4534904701c0b3efaa.jpg",
       "images": [
         "https://media.rawg.io/media/screenshots/f1e/f1e602597b3e812ce83222c93318329b.jpg",
         "https://media.rawg.io/media/screenshots/90b/90b1570910eb0d9db4b30a02e01d84b2.jpg",
@@ -5341,6 +6077,25 @@
       "traducao": false
     },
     {
+      "id": "3177f6d7-aedb-4b37-a77e-b59198ed81cb",
+      "title": "Guitar Hero III: Legends of Rock",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "Guitar Hero III: Legends of Rock",
+      "description": "Jogo de Nintendo Switch.",
+      "cover": "https://media.rawg.io/media/games/444/444d319b3156101aeef3d1a8df219f3f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/adc/adc4dbe05e9662ad2e12b5f5d270f04b.jpg",
+        "https://media.rawg.io/media/screenshots/be3/be3e3c32cb354ee4ce537aa8fcdbfacc.jpg",
+        "https://media.rawg.io/media/screenshots/8d2/8d2119e3e6ef66795b24b0d2b885fb3a.jpg"
+      ]
+    },
+    {
       "id": "bb2654d9-3767-4208-baee-47e6053abf95",
       "title": "Gunbrella",
       "tags": "metroidvania",
@@ -5451,6 +6206,25 @@
       "traducao": false
     },
     {
+      "id": "77dbd728-1ce9-4817-81c5-549f0c8adf4d",
+      "title": "Hard Corps: Uprising",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Hard Corps: Uprising",
+      "description": "Thrilling retro run-and-gun action is back with a vengeance in Hard Corps: Uprising, a new 2D side scroller developed by ARC System Works that pays homage to classic Konami action series. Play as the soldier Bahamut as he begins to write his legend. Battle in the grueling trenches of Arcade mode or the all-new RISING mode, where a life bar and point system allow you to purchase items and upgrades to build your soldier up and achieve ultimate victory. Need help? Partner with a friend to lay down ...",
+      "cover": "https://media.rawg.io/media/screenshots/80c/80c7173a1731e4eeac88510eee50ead0.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/531/531261b08ec8db59806d84921169de7a.jpg",
+        "https://media.rawg.io/media/screenshots/985/9852fcfd8e955dc5853b302a263ee79e.jpg",
+        "https://media.rawg.io/media/screenshots/1a5/1a5fda073d4fac570a94fb66cef02045.jpg"
+      ]
+    },
+    {
       "id": "aeff1d91-7afd-4e95-83d0-ff1e26a51741",
       "title": "Harry Potter: Quidditch Champions",
       "tags": "quadribol",
@@ -5484,9 +6258,9 @@
       "raw": "Harvest Moon: The Winds of Anthos(Fazenda)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "a1f3388e-af4a-40a4-8a52-24daaf7cdf26",
@@ -5601,6 +6375,25 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "d5cf6cd4-4c1d-404e-87ba-f86ab99773b9",
+      "title": "Hello Kitty Party",
+      "tags": "Mario party like",
+      "genre": "Party game",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Hello Kitty Party(Mario party like)",
+      "description": "The party starts here with Hello Kitty and her adorable Sanrio friends!\nGet together with this cute and playful group as they shop, sew, cook,\ndance, make dresses, dress up and much more in 25 different games. Find\nout what’s made the beloved Hello Kitty franchise a worldwide hit!\n\nMore than 25 different easy-to-pick-up-and-play mini-games starring\nHello Kitty and her Sanrio friends: Keroppi, Badtz-Maru, My Melody and\nmore\n\nHave a Party – Send out personalized invitations to any of Hello\nKitty's...",
+      "cover": "https://media.rawg.io/media/screenshots/ee3/ee3f15524bd14fd30502ff8bf95289c9.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c9a/c9a535a5e5b754f329ec4bf7857fe67e.jpg",
+        "https://media.rawg.io/media/screenshots/a28/a28cec78eaa57b55b7bd7e2e191d8dc2.jpg",
+        "https://media.rawg.io/media/screenshots/21f/21f19d1fe4cc9f1a274ef7e41026b518.jpg"
+      ]
     },
     {
       "id": "cd29aea8-af67-4c43-8cc2-6ef143bc3895",
@@ -5920,7 +6713,7 @@
       "raw": "Immortals: Fenyx Rising(Mundo Aberto)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -5939,7 +6732,7 @@
       "raw": "INAZUMA ELEVEN: Victory Road(Futebol de rpg)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -6151,6 +6944,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "7739347f-51a0-43a8-a602-75355849f1ed",
+      "title": "Jak and Daxter Trilogy",
+      "tags": "Plataforma 3d",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Jak and Daxter Trilogy(Plataforma 3d)",
+      "description": "The Dynamic Duo is Back!\nThe Jak and Daxter Collection™ features all three best-selling PlayStation®2 classic hits: Jak and Daxter: The Precursor Legacy®, Jak II™ and Jak 3™ fully remastered in high definition, stereoscopic 3D and with Trophy support. This collection follows the adventures of fan favorite Jak and his friend Daxter through a series of action packed adventures. The Jak and Daxter Collection™ blends action, shooting, driving, and action platformer into one complete PS3™ package.\nEa...",
+      "cover": "https://media.rawg.io/media/screenshots/1b9/1b9b9be56b1323485b537ed2d6b670e8.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/52c/52c185539a8e8dd673cc8a64c517e07b.jpg",
+        "https://media.rawg.io/media/screenshots/53f/53fc761ed5332a31df0dcb81bda1c321.jpg",
+        "https://media.rawg.io/media/screenshots/9c0/9c0af651e27e994585dfb7831641fe21.jpg"
+      ]
     },
     {
       "id": "f0a9fbac-71f0-477b-b6ea-d1809d353b8f",
@@ -6407,8 +7219,8 @@
       "multiplayer": false,
       "nintendo": false,
       "ptBr": false,
-      "traducao": false,
-      "favorite": false,
+      "traducao": true,
+      "favorite": true,
       "raw": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX(Jrpg)",
       "description": "KINGDOM HEARTS INTEGRUM MASTERPIECE\n※The items in this bundle are also available as individual purchases.\nExperience the full story of KINGDOM HEARTS! The journey begins in KINGDOM HEARTS -HD 1.5+2.5 ReMIX- as Sora, Donald, and Goofy battle the Heartless, making friends and having spectacular adventures along the way. The story culminates in KINGDOM HEARTS III + Re Mind, where our heroes take on tremendous challenges and persevere against the darkness threatening iconic Disney and Pixar worlds.\n...",
       "cover": "https://media.rawg.io/media/screenshots/c63/c63dd7138b94cf9b9ee47ac4b7971e3f.jpg",
@@ -6435,7 +7247,7 @@
       "nintendo": false,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "b3fcd8d2-1340-4499-a749-1be343143a2d",
@@ -6768,7 +7580,7 @@
       "raw": "Lego Star Wars: The Skywalker Saga(Aventura)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -7057,6 +7869,25 @@
       "traducao": false
     },
     {
+      "id": "d5b5f68b-f860-4f39-a08c-799f2046c02c",
+      "title": "Lost Odyssey",
+      "tags": "Jrpg",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Lost Odyssey(Jrpg)",
+      "description": "Lost Odyssey is the story of Kaim, an immortal character who has lived more than 1,000 years. He doesn't remember his past, and he doesn't know where his future lies. Throughout Kaim's journey, a handful of characters join him on an odyssey to discover their intricate past and destiny, leading players through a dramatic story of massive scale. Massively multiplayer online role-playing game elements are blended into the game's traditional role-playing game system, enabling players to make strateg...",
+      "cover": "https://media.rawg.io/media/games/25e/25efc107f35db6be809152f0f9dc793d.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/6b8/6b81cbee5a906c48dcab5e41fb5cbe32.jpg",
+        "https://media.rawg.io/media/screenshots/b19/b199e7956ee9f910403312f22d137d58.jpg",
+        "https://media.rawg.io/media/screenshots/0ae/0ae2ae6419330f82f2049259b15e3ebe.jpg"
+      ]
+    },
+    {
       "id": "76623f2a-29b5-421d-876f-54580e951dda",
       "title": "Lost Sphear",
       "tags": "JRpg",
@@ -7147,7 +7978,7 @@
       "raw": "Luigi's Mansion 3(Aventura e puzzle) (Multiplayer)",
       "multiplayer": true,
       "nintendo": true,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -7238,6 +8069,21 @@
       "traducao": false
     },
     {
+      "id": "81ae2049-5300-424d-9f21-2f0028479c8c",
+      "title": "Maestro",
+      "tags": "Jogo de ser maestro",
+      "genre": "Jogos de música",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Maestro(Jogo de ser maestro)",
+      "description": "Jogo de Nintendo Switch. Jogo de ser maestro",
+      "cover": "",
+      "images": []
+    },
+    {
       "id": "dbff4748-86f2-4193-9046-6def2a66c685",
       "title": "Majogami",
       "tags": "Plataforma 2d /ação",
@@ -7276,6 +8122,25 @@
       "traducao": false
     },
     {
+      "id": "690dc645-8457-4bd4-9fa9-b8fa604657c4",
+      "title": "Maneater",
+      "tags": "Jogo de tubarão",
+      "genre": "Plataforma,Ação,Aventura",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Maneater(Jogo de tubarão)",
+      "description": "Maneater is a Single-Player Action RPG, set in the unforgiving waters of the Gulf Coast. Fight to survive in the open ocean, with danger lurking at every depth. Your only tools are your wits, your jaws, and an uncanny ability to evolve as you feed. Anything and everything is on the menu... kill or be killed.Become a MANEATER\nPlay as a giant Bull Shark and terrorize the coastal waterways.  Tear swimmers and divers limb from limb, give the humans a reason to fear you.Explore a massive open world\nI...",
+      "cover": "https://media.rawg.io/media/games/895/8951013b8ace2d652727df2f9023cbb8.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/414/414969b17f73b6450630c2f9caac77ef.jpg",
+        "https://media.rawg.io/media/screenshots/eda/eda5e4ce43cd26071d1c20c11746cc86.jpg",
+        "https://media.rawg.io/media/screenshots/a27/a27904227bcb9db20d17ba4dca7ab852.jpg"
+      ]
+    },
+    {
       "id": "8fb16ba0-33df-4b93-8c28-fff9a650764e",
       "title": "Manic mechanics",
       "tags": "overcooked like",
@@ -7309,7 +8174,7 @@
       "raw": "Mario & Luigi: Brothership(jrpg)",
       "multiplayer": false,
       "nintendo": true,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -7406,6 +8271,44 @@
       "favorite": false,
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "7b62428d-27b6-47e2-9bd4-9b1f828a55a9",
+      "title": "Mario kart wii",
+      "tags": "Corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Mario kart wii(Corrida)",
+      "description": "Drivers, start your engines!\n\nThe worldwide race is on with a whole new set of tricks, tracks, and\nways to play! Place first in Grand Prix circuits or clear skill-based\nmissions.\n\nWii Wheel: Transform your Wii Remote in to a steering wheel\nthat feels natural in anyone's hands. (Wii Wheel not included)\n\nNew Wheels and Courses: cruise brand-new tracks and arenas, or\nenjoy a blast from the past going fender-to-fender on one of the\nclassics. Tired of riding on four wheels? Bust out one of the all-ne...",
+      "cover": "https://media.rawg.io/media/screenshots/68a/68a5dfb584c006bb3064b83881669aaf.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/145/145f3ab5169fec11a8424617437f0a04.jpg",
+        "https://media.rawg.io/media/screenshots/54e/54e9b2f049e66efcc7bcacff1df88749.jpg",
+        "https://media.rawg.io/media/screenshots/b21/b2129efd98efe793c9920c2a836a1ec3.jpg"
+      ]
+    },
+    {
+      "id": "d8f4df4e-1111-4485-8f08-d23f291701c3",
+      "title": "Mario Kart: Double Dash",
+      "tags": "Corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Mario Kart: Double Dash(Corrida)",
+      "description": "Mario Kart: Double Dash!! (Japanese: マリオカートダブルダッシュ!!, Hepburn: Mario Kāto: Daburu Dasshu!!) is a racing game developed by Nintendo Entertainment Analysis & Development and published by Nintendo for the GameCube in 2003. The game is the fourth installment in the Mario Kart series and the third for home consoles after Mario Kart 64. It was preceded by Mario Kart: Super Circuit from 2001 and was followed by the handheld game Mario Kart DS, which was released for the Nintendo DS in 2005.\nSimilar to ...",
+      "cover": "https://media.rawg.io/media/games/379/379d8862e9dfccb12bfba3a131d99dd8.png",
+      "images": [
+        "https://media.rawg.io/media/screenshots/7c8/7c8cc1d886241db53a5d4e73c1905ac0.jpg",
+        "https://media.rawg.io/media/screenshots/6fd/6fdcfec0d025992d4e774c1971d3cd85.jpg",
+        "https://media.rawg.io/media/screenshots/bb3/bb34e1a4a5c570747316f50337dde8a0.jpg"
+      ]
     },
     {
       "id": "6a23e102-05fa-40c4-84f5-e7d31ffdc844",
@@ -7528,7 +8431,7 @@
       "nintendo": false,
       "ptBr": true,
       "traducao": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Marsupilami 2: Salsa Palombia",
       "description": "Jogo de Nintendo Switch.",
       "cover": "https://sm.ign.com/t/ign_es/screenshot/default/marsupilami-2-salsa-palombia_aa8p.1280.jpg",
@@ -7590,6 +8493,25 @@
       "traducao": false
     },
     {
+      "id": "54be5b43-7c9e-4c3c-a707-bfdf35daddb5",
+      "title": "Mass Effect 1, 2",
+      "tags": "Rpg de tiro",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Mass Effect 1, 2(Rpg de tiro)",
+      "description": "Mass Effect II is a sequel to Mass Effect one, following the story of Captain Shepard in his or her journey in saving the Galaxy from Reapers. Just after the fight against Saren, Shepard dies and drifts in open space. Being collected by Cerberus and the lead man, The Illusive Man, Shepard has to investigate attacks on human colonies around the Milky Way, and discover that now the Reapers using some new insectoid called the Collectors. \n\nYou can choose from different classes to play, for exampl...",
+      "cover": "https://media.rawg.io/media/games/3cf/3cff89996570cf29a10eb9cd967dcf73.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/3e9/3e987ae85497ded8e4fea09634be9c0a.jpg",
+        "https://media.rawg.io/media/screenshots/be5/be56c7c5c5b0f10644213f99051525f4.jpg",
+        "https://media.rawg.io/media/screenshots/61c/61c0fb8a92ffdd64e9355202cbf1d3f2.jpg"
+      ]
+    },
+    {
       "id": "122b56c4-c33b-491e-b483-9ab8971eefbf",
       "title": "Master Detective Archives: RAIN CODE",
       "tags": "investigação",
@@ -7607,6 +8529,63 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "a69dc38c-4670-432f-8e02-2fab1d78af96",
+      "title": "Max Payne",
+      "tags": "Tiro",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Max Payne(Tiro)",
+      "description": "Max Payne is a man with nothing to lose in the violent, cold urban night. A fugitive undercover cop framed for murder and now hunted by cops and the mob. Max is a man with his back against the wall, fighting a battle he cannot hope to win. Prepare for a new breed of deep action game. Prepare for pain...\nDeveloped by Remedy Entertainment and produced by 3D Realms, Max Payne is a relentless story-driven game about a man on the edge, fighting for his justice while uncovering plot-twists and twisted...",
+      "cover": "https://media.rawg.io/media/games/2f5/2f5eb72fe45540e93ac2726877551a20.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/fc9/fc9cef07344793d0a5dc7b1eaac1ad5b.jpg",
+        "https://media.rawg.io/media/screenshots/4b0/4b08a5a364777c17596c4ba37650b170.jpg",
+        "https://media.rawg.io/media/screenshots/e62/e62caba6d3b00a0d50d00ecd8c0aeb5f.jpg"
+      ]
+    },
+    {
+      "id": "2998d2a3-6faa-4997-b9a2-c77b9d261a11",
+      "title": "Max Payne 2: The Fall of Max Payne",
+      "tags": "Tiro",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Max Payne 2: The Fall of Max Payne(Tiro)",
+      "description": "Max Payne 2: The Fall of Max Payne is a third-person shooter, serving as a direct sequel to the first game. The player follows the story of an NYPD detective, tasked with resolving crimes and answering many questions of its predecessor’s story. The game is set in noir tones, providing with main character’s monologues and various cutscenes.\nThe titular protagonist, Max Payne, is a traumatized officer of the police. After the first game’s events, Max is once again involved in the bloody conflicts ...",
+      "cover": "https://media.rawg.io/media/games/6fd/6fd971ffa72faa1758960d25ef6196bc.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/69f/69f55950ca3dd483cff0e2c74726a520.jpg",
+        "https://media.rawg.io/media/screenshots/3a1/3a1ffe1d81286a0fa40899e070a128b0.jpg",
+        "https://media.rawg.io/media/screenshots/0f1/0f175d7cff768e1a20de8340d5aea4f6.jpg"
+      ]
+    },
+    {
+      "id": "ae6b1897-f2c0-4ec3-80d6-9a8042facf24",
+      "title": "Max Payne 3",
+      "tags": "Tiro",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Max Payne 3(Tiro)",
+      "description": "In Max Payne III we see Max from a new perspective. Taking place nine years after the second game, Payne left the police department in New York and now serves as a private security contractor in São Paulo, Brazil. Guarding the Branco family - Ricardo, Victor and Marcelo, everything turns into a disaster when a local street gang kidnaps Ricardo's wife. In attempt saving Ricardo's wife, another outlaw involves. In the end, Max has to infiltrate the gang to save Fabiana and perform some justice.\n\n...",
+      "cover": "https://media.rawg.io/media/games/5bf/5bf88a28de96321c86561a65ee48e6c2.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/05b/05b7b6970c42861b24c97a829135f685.jpg",
+        "https://media.rawg.io/media/screenshots/770/7706c93f23fef77b8e500eb7ee06eee9.jpg",
+        "https://media.rawg.io/media/screenshots/898/89879b7064e612c95bf976d6abc2fa0c.jpg"
+      ]
     },
     {
       "id": "724b0266-9750-41b6-90ef-03e44ad5044a",
@@ -7735,7 +8714,7 @@
         "https://media.rawg.io/media/screenshots/eee/eeec2fb44b291d4603d9c94839f321c3.jpg"
       ],
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -7776,6 +8755,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "b889f616-b9ce-4981-ad2b-cf6fdb5f56e7",
+      "title": "Metal Gear Rising: Revengeance",
+      "tags": "Hack n slash",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Metal Gear Rising: Revengeance(Hack n slash)",
+      "description": "After the events of the uprising took four years. Naomi Hunter creates the FOXAVILE computer virus that destroys the system of \"Sons of the Patriots\", thereby putting an end to the military economy, what turned the war into a profitable business. PMSC (Private Military Security Companies) began to protect essential people and act as peacekeepers. You play as Raiden, a katana-wielding cyborg who is forced to join the PMSC to protect his family.\n\nMost of the gameplay Raiden has to cut enemies and ...",
+      "cover": "https://media.rawg.io/media/games/8e6/8e699e91cf77c2060b6d515e2135b1b1.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c79/c79cd1481435fdae430461584cd4540d.jpg",
+        "https://media.rawg.io/media/screenshots/417/4179c7023902e366e0834b87b471a9f7.jpg",
+        "https://media.rawg.io/media/screenshots/98d/98db5e4c6bfd3472a4bcab9197965a24.jpg"
+      ]
     },
     {
       "id": "d67b50c8-6aea-4630-b68a-34b60e5808b8",
@@ -7862,13 +8860,32 @@
       "nintendo": false,
       "ptBr": true,
       "traducao": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Metal Gear Solid: Master Collection 2(METAL GEAR 4 E PEACE WALKER)",
       "description": "Jogo de Nintendo Switch. METAL GEAR 4 E PEACE WALKER",
       "cover": "https://image.api.playstation.com/vulcan/ap/rnd/202601/2201/10c1fc1cb379073791df85ad3bd235930896bfa9b20fa1f1.png",
       "images": [
         "https://www.pelaaja.fi/wp-content/uploads/2026/02/Metal-Gear-Solid-Master-Collection-Vol.-2-1536x864.jpg",
         "https://th.bing.com/th/id/R.d0d4fedaac4292951c469e806b164b97?rik=sGGglspQbFs%2bjg&riu=http%3a%2f%2fwww.hardcoregaming101.net%2fwp-content%2fuploads%2f2023%2f05%2fpeace-walker-ps3-29.jpg&ehk=oQcHYvYW6krqWsgS04nhNgbdHFzxMZBtagTXIoWKBe8%3d&risl=&pid=ImgRaw&r=0"
+      ]
+    },
+    {
+      "id": "67a23aff-fd6c-4cc4-bf70-afdc6bd42d58",
+      "title": "Metal Gear Solid: The Twin Snakes",
+      "tags": "Espionagem",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Metal Gear Solid: The Twin Snakes(Espionagem)",
+      "description": "Metal Gear Solid: The Twin Snakes is an action-adventure stealth video game co-developed by Silicon Knights and Konami Computer Entertainment Japan for the Nintendo GameCube video game console in March 2004. The game is a remake of Metal Gear Solid, originally developed by Konami for the PlayStation in 1998.\nThe Twin Snakes features graphical improvements over the original, new cut scenes written and directed by Ryuhei Kitamura, and gameplay functions originally introduced in the sequel Metal Ge...",
+      "cover": "https://media.rawg.io/media/games/275/2752034244033a258fd5fcdfb8501b72.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/8cd/8cdbc2f163c1590a67070efaa0267979.jpg",
+        "https://media.rawg.io/media/screenshots/733/73335bcb13e3f3731bbe304617a67ccd.jpg",
+        "https://media.rawg.io/media/screenshots/9df/9df9fe7e0c60af573552e6f305753896.jpg"
       ]
     },
     {
@@ -7948,6 +8965,25 @@
       "traducao": true
     },
     {
+      "id": "49c9bc27-5c9d-45b7-aebf-6127741f2022",
+      "title": "Metroid Prime 2: Echoes",
+      "tags": "FPS metroidvania",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Metroid Prime 2: Echoes(FPS metroidvania)",
+      "description": "Metroid Prime 2: Echoes is a first person action-adventure video game developed by Retro Studios and published by Nintendo for the GameCube video game console. It is the seventh published game in the Metroid series, a sequel to Metroid Prime, and the first game in the series with a multiplayer feature. Echoes was released in North America, Europe, and Australia in 2004; and in Japan under the name Metroid Prime 2: Dark Echoes in May 2005.\nThe story of Echoes follows bounty hunter Samus Aran afte...",
+      "cover": "https://media.rawg.io/media/games/852/85222e407cba4c699ae7e6f4742b8b1a.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/f6a/f6a2b470b994e0dabe9f28bdb48f34c7.jpg",
+        "https://media.rawg.io/media/screenshots/c74/c7408408fddb154921a29e900a288460.jpg",
+        "https://media.rawg.io/media/screenshots/996/996425432ade1527d871463d596a9955.jpg"
+      ]
+    },
+    {
       "id": "c225c07b-faef-4986-a79a-e0de98110dec",
       "title": "Metroid Prime Remastered",
       "tags": "Fps/Metroidvania",
@@ -7965,6 +9001,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "3b203cc4-0e7a-4490-9ed7-c7aacf06af83",
+      "title": "Midnight Club 3: Dub Edition",
+      "tags": "Corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Midnight Club 3: Dub Edition(Corrida)",
+      "description": "Midnight Club 3: DUB Edition delivers insanely fast, open city racing in Atlanta, San Diego, and Detroit, complete with 8-player online competition and the most comprehensive vehicle customization ever seen in a video game. Drive the hottest licensed real life SUVs, import tuners, muscle cars, choppers and luxury rides, and trick them out with the latest rims, trims, and upgrades just like in the pages of DUB.",
+      "cover": "https://media.rawg.io/media/games/f84/f844ecd663816e12b7e2e906790ce027.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/b1c/b1c8eefb4af74945b886e248c8686b1b.jpg",
+        "https://media.rawg.io/media/screenshots/ebf/ebf1b4c73c0b50c705e4a3a93308df08.jpg",
+        "https://media.rawg.io/media/screenshots/c4a/c4a36c9caffbbf492a22c50740863d96.jpg"
+      ]
     },
     {
       "id": "c39df119-a44c-4f9b-9046-eee30504ff0d",
@@ -8089,7 +9144,7 @@
       "nintendo": false,
       "ptBr": true,
       "traducao": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Monopoly: Star Wars™ Heroes vs. Villains(Tabuleiro)",
       "description": "Banco imobiliário de Star Wars",
       "cover": "https://www.nintendo-insider.com/wp-content/uploads/2026/04/monopoly_star_wars_heroes_vs_villains_banner-1600x900.jpg",
@@ -8172,6 +9227,21 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "394bc286-9d81-4cce-a1ef-fec4caf04768",
+      "title": "Monster Train 2",
+      "tags": "Rogue like de carta",
+      "genre": "Rogue Like",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Monster Train 2(Rogue like de carta)",
+      "description": "Jogo de Nintendo Switch. Rogue like de carta",
+      "cover": "",
+      "images": []
     },
     {
       "id": "7a25c634-2d05-4833-84e1-abeb03d9ff68",
@@ -8265,6 +9335,25 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "67d69ee5-7a68-456a-805b-dc34b154d686",
+      "title": "Mortal Kombat Shaolin monks",
+      "tags": "Briga de rua",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Mortal Kombat Shaolin monks(Briga de rua)",
+      "description": "Mortal Kombat: Shaolin Monks is an Action/Adventure title driven by both intense single and multi-player action. Similar to \"Mortal Kombat: Deception,\" background interactions (i.e., acid pits, living trees, spiked ceilings, etc.), multiple new fatalities, and action-based puzzles also play an important role in the player's quest for an \"outstanding\" victory. Mortal Kombat: Shaolin Monks features an impressive line-up of Mortal Kombat characters, as well, that make frequent appearances as enemie...",
+      "cover": "https://media.rawg.io/media/games/d2f/d2f391bd107e2b3322789ddedbd90b18.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/a74/a7480ac6021b0e143e60f100dcf4d5c2.jpg",
+        "https://media.rawg.io/media/screenshots/130/1307030f28886a71b2b7d70cf2913c04.jpg",
+        "https://media.rawg.io/media/screenshots/cdf/cdf0278d133a53d6472ddd777f7794ca.jpg"
+      ]
     },
     {
       "id": "c5bfd261-fa22-4078-b832-46d6db14551a",
@@ -8401,7 +9490,7 @@
     },
     {
       "id": "91caab34-13da-4278-aaa9-22214efaf307",
-      "title": "Naruto Ultimate ninja storm 4",
+      "title": "Naruto Ultimate ninja storm 1,2,3,4",
       "tags": "Luta",
       "cover": "https://media.rawg.io/media/screenshots/89c/89cbbdff281fac41adf04987f4c8a3f2.jpg",
       "description": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  11 HOURS 08 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
@@ -8411,7 +9500,7 @@
         "https://media.rawg.io/media/screenshots/263/263f0cc3340eb3ac3429872d1cbca43f.jpg"
       ],
       "genre": "Luta",
-      "raw": "Naruto Ultimate ninja storm 4(Luta)",
+      "raw": "Naruto Ultimate ninja storm 1,2,3,4(Luta)",
       "multiplayer": true,
       "nintendo": false,
       "favorite": false,
@@ -8431,7 +9520,7 @@
       "raw": "Naruto X Boruto: Ultimate Ninja Storm Connections(Luta)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -8455,6 +9544,25 @@
       "traducao": false
     },
     {
+      "id": "4ab839cd-ce24-46fa-92ff-4b68d94265d0",
+      "title": "Need for Speed Carbon",
+      "tags": "Corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Need for Speed Carbon(Corrida)",
+      "description": "Need for Speed™ Carbon takes handheld racing to a whole new level with all-new crew-based gameplay and an exclusive east coast open-world city. Settle an ongoing turf war by building an unstoppable crew, winning races against your fiercest rivals, and outwitting the cops. How you choose and manage your crew will be the difference between victory and defeat. The city is yours for the taking with Need for Speed™ Carbon, the ultimate in handheld racing.",
+      "cover": "https://media.rawg.io/media/games/35f/35f815a22c4678b4fe76073f0f56df8e.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/2a7/2a791437591cc550259f913b0bd22749.jpg",
+        "https://media.rawg.io/media/screenshots/6d7/6d7a74dbaa11a6034cec0c6644b4f543.jpg",
+        "https://media.rawg.io/media/screenshots/8e4/8e4c5536af6c3843f0839d094235abe5.jpg"
+      ]
+    },
+    {
       "id": "08bea36f-42c1-44d9-8b40-5ab5843f584d",
       "title": "Need for Speed Hot Pursuit",
       "tags": "Corrida",
@@ -8469,9 +9577,66 @@
       "raw": "Need for Speed Hot Pursuit(Corrida)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "8d0230c6-301e-4a9c-84a8-18b852199b86",
+      "title": "Need for Speed: Most Wanted",
+      "tags": "Corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Need for Speed: Most Wanted(Corrida)",
+      "description": "Wake up to the smell of burnt asphalt as the scent of illicit street\nracing permeates the air. Need for Speed Most Wanted challenges you to\nbecome the most notorious and elusive street racer.\n\nFeatures\n\n• Master the art of cop evasion in Barricade Runner and other new race\nmodes.\n• Modify your ride to beat any tuner, muscle, or exotic.\n•\nCustomize the look of your car to elude police pursuit.\n• Win races,\nclimb the Blacklist, become the Most Wanted.",
+      "cover": "https://media.rawg.io/media/games/41b/41ba37b6a3e706dc1d27d49afbf0f72a.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c96/c962d8c17a532f240c1a25af6a5f0e6f.jpg",
+        "https://media.rawg.io/media/screenshots/03a/03adb977ba33b218fd16e3cd1ef8e5ef.jpg",
+        "https://media.rawg.io/media/screenshots/f2c/f2c449b40c6083d409579670f9f846d7.jpg"
+      ]
+    },
+    {
+      "id": "4aa3a50d-c1b9-4199-a63b-a8c9d31ca9b6",
+      "title": "Need for Speed: Underground",
+      "tags": "Corrida",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Need for Speed: Underground(Corrida)",
+      "description": "Need for Speed: Underground is the seventh installment in the Need for Speed series, and was developed by EA Black Box and published by Electronic Arts in 2003. It is the first game in the series to use the THX technology. Two different games were produced, one for consoles and Windows, and the other for the Game Boy Advance.\nUnderground rebooted the franchise, ignoring the previous Need for Speed games which featured sports cars and exotics. It was the first game in the series to offer a career...",
+      "cover": "https://media.rawg.io/media/games/7dd/7dd30ec2b261fa66c3567ddd845ec649.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/205/2057f413f01cb252f79acd7c12fddc50.jpg",
+        "https://media.rawg.io/media/screenshots/cce/cce20df0ad10c39aa339fc810a3c5a5b.jpg",
+        "https://media.rawg.io/media/screenshots/fee/feefb6ad21145e3e3f2d1299d69e3f6b.jpg"
+      ]
+    },
+    {
+      "id": "294d6251-a47a-44e8-8d34-1a693a380219",
+      "title": "Need for Speed: Underground 2",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Need for Speed: Underground 2",
+      "description": "Need for Speed: Underground 2 is a cross-platform racing video game and the eighth installment in the popular Need for Speed driving game series published and developed by Electronic Arts. Released in 2004, it is the direct sequel to Need for Speed: Underground, and is part of the Need for Speed series, available on Microsoft Windows, Game Boy Advance, GameCube, PlayStation 2, Xbox, PlayStation Portable, Nintendo DS and mobile phones. Like its predecessor, it was also commercially successful, br...",
+      "cover": "https://media.rawg.io/media/games/dc6/dc68ca77e06ad993aade7faf645f5ec2.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/9ec/9eca49be680b10fbc6198fa1df4a4c6d.jpg",
+        "https://media.rawg.io/media/screenshots/43a/43af1691ae89dcd6a08e0dc38d92d12d.jpg",
+        "https://media.rawg.io/media/screenshots/967/96795e6f0340d946251793defdb37ad3.jpg"
+      ]
     },
     {
       "id": "d9b207c9-f488-4291-980f-306439e02626",
@@ -8941,7 +10106,7 @@
       "raw": "No heroes here 2(Tower defenseMultiplayer)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -9083,7 +10248,7 @@
       "genre": "RPG,RPG Tático e visual novel",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Octopath Traveler 0(Jrpg)",
       "description": "Start from zero and discover the newest entry in the OCTOPATH TRAVELER series. Experience a story of restoration and retribution over the divine rings—an epic saga that unfolds across the realm of Orsterra.",
       "cover": "https://media.rawg.io/media/screenshots/f1b/f1b0778dffc9162299536461bf9238cf.jpg",
@@ -9189,6 +10354,23 @@
       "traducao": false
     },
     {
+      "id": "e415329d-33b5-4cd1-8db1-b41f1191f34d",
+      "title": "One Piece Grand Gourmet",
+      "tags": "Jogo de restaurante",
+      "genre": "Simulador,jogo de criação,Fazenda e cozy games",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": false,
+      "raw": "One Piece Grand Gourmet(Jogo de restaurante)",
+      "description": "Jogo de Nintendo Switch. Jogo de restaurante",
+      "cover": "https://www.nintendo.com/eu/media/images/assets/nintendo_switch_2_games/onepiecegrandgourmet/16x9_OnePieceGrandGourmet_image1600w.jpg",
+      "images": [
+        "https://i.playground.ru/i/screenshot/290599/one_piece_grand_gourmet.jpg"
+      ]
+    },
+    {
       "id": "54b6dd95-1f80-4048-b02e-8b9a7a01a2de",
       "title": "One Piece Odyssey",
       "tags": "Jrpg",
@@ -9241,7 +10423,7 @@
       "raw": "One step from eden(M Nework like)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -9271,7 +10453,7 @@
       "genre": "Souls like e Hack n Slash",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Onimusha: Warlords(Hack n Slash)",
       "description": "Capcom’s riveting samurai adventure returns! This version includes the original game’s intense swordplay and dramatic revenge story, plus a host of enhancements. Improved controls allow players to move and fight with analog-stick precision. The crisp, high-definition visuals support 16:9 widescreen as well as the original 4:3 resolution display. A new soundtrack brings the feudal Japan setting to life with an air of authenticity and intrigue. Experience this enhanced version of the best-selling ...",
       "cover": "https://media.rawg.io/media/games/377/37729d1d479e919fd01d32cf1150c2b3.jpg",
@@ -9696,6 +10878,25 @@
       "traducao": false
     },
     {
+      "id": "4bc533cb-a6a3-46c9-9a31-ae141d819f16",
+      "title": "Pes 21",
+      "tags": "Futebol",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Pes 21(Futebol)",
+      "description": "Win as One in EA SPORTS™ FIFA 21, powered by Frostbite™. FIFA 21 has more ways to play than ever before - including the UEFA Champions League and CONMEBOL Libertadores. Stay tuned for exciting news to come.",
+      "cover": "https://media.rawg.io/media/games/df4/df415b18835f91a1b4db1da294996ee5.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/66b/66ba6634cf120affd5e91db5d7e4eb0c.jpg",
+        "https://media.rawg.io/media/screenshots/92a/92a283ea456d112eecfc2ac7d70fa093.jpg",
+        "https://media.rawg.io/media/screenshots/713/713aada6ec4aee4e513123dc79dff09a.jpg"
+      ]
+    },
+    {
       "id": "f5a6a7ab-b69a-4e95-b352-b30fcbb095af",
       "title": "Phantom Brave: The Lost Hero",
       "tags": "RpgTatico",
@@ -9846,6 +11047,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "dd8a71d7-34b8-4a8e-88e5-8a51b5e04428",
+      "title": "PlateUp!",
+      "tags": "Overcooked like",
+      "genre": "Party game",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "PlateUp!(Overcooked like)",
+      "description": "Join us on Discord!\nAbout the GamePlateUp! combines chaotic kitchen and restaurant management with strategic planning and development to create a delightful roguelite dish unlike any other.\nUp to four players build and run a restaurant from scratch, choosing dishes, buying and placing appliances – some of which can be daisy-chained together to create ambitious automatic kitchens – cooking food and serving customers.\nPlayers have free rein to design their restaurant which will expand and develop ...",
+      "cover": "https://media.rawg.io/media/screenshots/4f7/4f7d3cbeeb01374e9fa5ebb7fbce293f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/4e9/4e9c7fab7d73f0abd99488b38703de96.jpg",
+        "https://media.rawg.io/media/screenshots/ba4/ba4490fc29cfae9892fcb5c86bc34cb8.jpg",
+        "https://media.rawg.io/media/screenshots/1f1/1f1d95f5afd9fce4c12229f5a8109346.jpg"
+      ]
     },
     {
       "id": "5fd4542c-8a1e-4193-b6af-9cde623ef9e3",
@@ -10447,6 +11667,25 @@
       "traducao": false
     },
     {
+      "id": "db32ab98-7fd6-423b-a500-1ab7cd7596d8",
+      "title": "Resident evil code: veronica",
+      "tags": "Terror",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Resident evil code: veronica(Terror)",
+      "description": "First released on the Sega Dreamcast the game featured fully 3D environments, which was quite revolutionary for the series as it previously relied on static background images. A first re-release of the game was the Kanzenban (完全版) edition for the Dreamcast which was later also the base for later ports of the game. It subsequently got ported onto the PS2 and the Gamecube, renamed to Code Veronica X and re-released again as HD version for the PS3/4 and XBOX 360.\n\nClaire Redfield, known from Reside...",
+      "cover": "https://media.rawg.io/media/games/0a5/0a512dd1d273d1a7aba705944264ac44.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/bad/bad936fadc59741816abff3fbfb23215.jpg",
+        "https://media.rawg.io/media/screenshots/9c5/9c5b015504dedad42c3fc7a246147b3f.jpg",
+        "https://media.rawg.io/media/screenshots/914/91400c75db77a52d08ebb2a939986b6b.jpg"
+      ]
+    },
+    {
       "id": "6cc4dc41-dbba-4198-8f1b-e8a2d1292377",
       "title": "Resident Evil Revelations",
       "tags": "Terror",
@@ -10727,7 +11966,7 @@
       "raw": "RollerCoaster Tycoon® Classic(Simulador de parque)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -10879,7 +12118,7 @@
       "nintendo": false,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "e8567770-dd19-431f-a508-cc94d1127ab8",
@@ -10896,7 +12135,7 @@
       "raw": "Rune Factory: Guardians of Azuma(Jrpg Fazendinha)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -11144,7 +12383,7 @@
       "multiplayer": false,
       "nintendo": false,
       "favorite": false,
-      "ptBr": false,
+      "ptBr": true,
       "traducao": false
     },
     {
@@ -11194,7 +12433,7 @@
       "nintendo": false,
       "ptBr": false,
       "traducao": true,
-      "favorite": false,
+      "favorite": true,
       "raw": "Scott Pilgrim vs. the World: The Game(Briga de rua)",
       "description": "SCOTT PILGRIM is the ROCK-N-ROLL ACTION LOVE-STORY for the 8-BIT GENERATION. Scott Pilgrim is a lovable loser and the best fighter in the province. He is in love with Ramona Flowers. But she has baggage! To get the girl, Scott must defeat the League of Ramona’s evil exes. Be prepared for some serious action... - Team-up with up to 3 of your friends as SCOTT, RAMONA, STEPHEN and KIM, each with their own signature moves and attacks. - 8-BIT animations by the world-famous Pixel Artist PAUL ROBERTSO...",
       "cover": "https://media.rawg.io/media/games/313/3131eaaea9b3e6f69763a150b5a4cdf6.jpg",
@@ -11291,9 +12530,28 @@
       "raw": "Shadow labyrinth(Metroidvania)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "34b54b1f-3ae5-4377-8426-7a21ffdf4eda",
+      "title": "Shadow of the Colossus",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Shadow of the Colossus",
+      "description": "PlayStation 2 classic that never made it out of the Sony game system. An eerie and surreal tale about sacrifice and cruelty that the world contains. \n\nPlay as Wander -- young warrior that roams vast and hollow game universe that’s surrounded by sharp cliffs and endless water. He is on the mission to kill 16 gargantuan colossi all scattered around the game world. \n\nEach colossus is a puzzle and can be killed only after solving it. At Wander’s disposal are his sword and bow that helps him climb th...",
+      "cover": "https://media.rawg.io/media/games/6ac/6ac602e70c837ababdf025e997391d9c.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/50f/50f2ad4f89a1a227130632e6bf484256.jpg",
+        "https://media.rawg.io/media/screenshots/b5c/b5c88e37efc2438c6a9d0c9e96e15b25.jpg",
+        "https://media.rawg.io/media/screenshots/d35/d3578202d67b21e4cd2cc2d594afd992.jpg"
+      ]
     },
     {
       "id": "5d7c00bf-f676-475b-aeb5-5ee68800bac1",
@@ -11614,6 +12872,82 @@
       "traducao": true
     },
     {
+      "id": "1bdcddb2-dc00-4297-9960-669571d60351",
+      "title": "Silent Hill 2",
+      "tags": "Terror(Não é o remake)",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Silent Hill 2(Terror(Não é o remake))",
+      "description": "Having received a letter from his deceased wife,\nJames heads to where they shared so many memories,\nin the hope of seeing her one more time: Silent Hill.\nThere, by the lake, he finds a woman eerily similar to her...\n\"My name...is Maria,\" the woman smiles. Her face, her voice... She's just like her.\nExperience a master-class in psychological survival horror―lauded as the best in the series―on the latest hardware with chilling visuals and visceral sounds.",
+      "cover": "https://media.rawg.io/media/games/09b/09b41c1a2c5761c5b1772a4ae238bb0e.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/b84/b84bf73824e8387369157ac7906421bd.jpg",
+        "https://media.rawg.io/media/screenshots/85e/85e8aa29b80f1c126d740acc674ec7a1.jpg",
+        "https://media.rawg.io/media/screenshots/dfe/dfec4b95e0100879f1f2da5c29761470.jpg"
+      ]
+    },
+    {
+      "id": "eb2c136f-1414-4904-baa6-1c7e5063409f",
+      "title": "Silent Hill 3",
+      "tags": "Terror",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Silent Hill 3(Terror)",
+      "description": "Silent Hill 3 continues the series' trademark brand of psychological horror and terrifying gameplay. As a teenage girl named Heather, you'll explore and unravel the mysterious connection between the godforsaken town and her inner fears. Along the way, you'll encounter many strange characters you're not sure are trustworthy. Silent Hill 3 also features enhanced graphical detail, a more complex storyline, new items and weapons, and even more grotesque monsters than the previous games. Step into th...",
+      "cover": "https://media.rawg.io/media/games/594/59415e7fe99545bb303c108b19f38667.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/183/1830e9c53123cf14377980a6fe5788b2.jpg",
+        "https://media.rawg.io/media/screenshots/557/5578df208f90b19b822fc99f396e262a.jpg",
+        "https://media.rawg.io/media/screenshots/2d7/2d7783d9db7bb0c875096e4b0e4b651e.jpg"
+      ]
+    },
+    {
+      "id": "4d19b3f0-16ca-4694-8356-96bb05268620",
+      "title": "Silent Hill 4: The Room",
+      "tags": "Terror",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Silent Hill 4: The Room(Terror)",
+      "description": "A room full of nightmares….\nHenry Townshend finds himself trapped in his apartment and the only escape is through a mysterious portal that leads to a horrifying alternate reality. With gruesome sights around every corner and his sanity being tested, he must find his way out of this nightmare. Enter The Room, a thrilling story in the most terrifying game series of all time.\n\nA riveting Silent Hill adventure with shocking plot twists\nFend off new monsters, including ghosts that defy physical reali...",
+      "cover": "https://media.rawg.io/media/games/333/333f5154f79c2e798869ae1ec7623baf.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/0ea/0ea349c4c2e05b4ed97a99279476bb39.jpg",
+        "https://media.rawg.io/media/screenshots/43a/43a8a6fe6cc2340e34821602cdc128ea.jpg",
+        "https://media.rawg.io/media/screenshots/088/088682525c591b4f766affccdc75ba67.jpg"
+      ]
+    },
+    {
+      "id": "282448a1-14ba-460c-86de-9604a357c4e9",
+      "title": "Silent Hill: Downpour",
+      "tags": "Terror",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Silent Hill: Downpour(Terror)",
+      "description": "The survival horror experience begins after a prison transport vehicle careens off the road, leaving lone inmate Murphy Pendleton stranded in Silent Hill. Gamers will encounter mind-bending puzzles, as well as horrific creatures and other world terrors using everyday objects from wooden chairs to glass bottles to fend off their enemies. The natural response, fight or flight is left to the player as they unravel a dark, thought-provoking storyline which will appeal to fans of the early, classic S...",
+      "cover": "https://media.rawg.io/media/games/a95/a9594a15415473719af1a4d0bf4fc9b7.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/b10/b10f099a15a3a1437d21fd8df50ab578.jpg",
+        "https://media.rawg.io/media/screenshots/4a1/4a1af1bd36d466869d23e0f66b96352e.jpg",
+        "https://media.rawg.io/media/screenshots/94b/94b47717033ef481cc40c332afc843db.jpg"
+      ]
+    },
+    {
       "id": "82a5d0e4-fc6b-470c-bf15-bdd752af72ae",
       "title": "Silent hope",
       "tags": "Rpgdungeon",
@@ -11631,6 +12965,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "c30348b4-9262-4ff2-8733-c9bcced01cbd",
+      "title": "Skate 3",
+      "tags": "Esporte",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Skate 3(Esporte)",
+      "description": "Skate 3 is a skateboarding simulator developed by EA Black Box. It is the third game in the series and is a direct sequel to Skate 2.\n\n###Plot\nThe game takes place sometime later after the events of Skate 2. The main protagonist, who is now known as The Legend, became one of the best skaters. He travels to a coastal town of Port Carventer to take part in a sponsored event but fails. To get to the top again, he has to put up his own team.\n\n###Gameplay\nPort Carventer differs a lot from San Vanselo...",
+      "cover": "https://media.rawg.io/media/games/122/1222277df1e3a000327b65d9ca45126a.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/a02/a02ced0cce9b53b0ea5a31c5b072885b.jpg",
+        "https://media.rawg.io/media/screenshots/9b3/9b31bcadb8a4b4bfe9d2ac6355b9738a.jpg",
+        "https://media.rawg.io/media/screenshots/f6e/f6e5f2af1d8329328172d4d2524c35e3.jpg"
+      ]
     },
     {
       "id": "d476060b-dd8d-405f-915c-fb4f1c805f20",
@@ -11690,6 +13043,25 @@
       "traducao": false
     },
     {
+      "id": "d1cd8825-ae4b-4e12-b484-dcfe30d1ecb1",
+      "title": "Sleeping Dogs",
+      "tags": "Estilo gta na china",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Sleeping Dogs(Estilo gta na china)",
+      "description": "Sleeping Dogs is a third-person action shooter with RPG elements, having Hong Kong as its central location. The city is an open world for the player’s exploration, and many gameplay features revolve around interacting with the surroundings. A huge aspect of immersion would be music, as it is themed according to the geographical location of the city.\nThe main character Wei Shen finds himself in various situations which lead to the development of the main story. Resolving conflicts between local c...",
+      "cover": "https://media.rawg.io/media/games/3d9/3d9bac98d79bcd2d445f829e8d6be902.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c1b/c1bed5e437aee38b17f1776eda423ac9.jpg",
+        "https://media.rawg.io/media/screenshots/bf9/bf990dd74de290ddabecb55fdf55051e.jpg",
+        "https://media.rawg.io/media/screenshots/9eb/9eb1aeebb31b148c0a300596bea9386d.jpg"
+      ]
+    },
+    {
       "id": "065e75c4-4803-43bd-ab05-0671f145b4a7",
       "title": "Slipstream",
       "tags": "corrida) (Multiplayer",
@@ -11707,6 +13079,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "ec735428-b542-4ea7-9aaa-6cccbf2d1401",
+      "title": "Sly Cooper",
+      "tags": "Plataforma 3d",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Sly Cooper(Plataforma 3d)",
+      "description": "Sly Cooper: Thieves in Time is a stealth-action platformer game developed by Sanzaru games. It is the fourth installment in the series and serves as a direct sequel to Sly 3: Honor Among Thieves.\n\n###Plot\nSly Cooper's friend Bentley notices that the pages of the Sly family clan manuscript turn blank. That means that someone is changing the history of the clan. Sly and his friends use a time machine that brings them back to feudal Japan in order to fix the timeline.\n\n###Gameplay\nLike the previous...",
+      "cover": "https://media.rawg.io/media/screenshots/83d/83d046e6efe7a6d4a31a88177e2605b5.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/63a/63a36946aa34d5eb10ff12cc6b816e5a.jpg",
+        "https://media.rawg.io/media/screenshots/750/7505a91d561c4858549cbbfd4d82b3c0.jpg",
+        "https://media.rawg.io/media/screenshots/a9d/a9d7d8fbb465b99950b2368e0daf572f.jpg"
+      ]
     },
     {
       "id": "cce7207d-e0d4-497c-ab86-6721c8ed54a7",
@@ -11971,6 +13362,25 @@
       "traducao": false
     },
     {
+      "id": "563ff627-b65c-4594-b72b-21be5474fe28",
+      "title": "Sonic Unleashed",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Sonic Unleashed",
+      "description": "Sonic the Hedgehog is on an adventure unlike any other! Powered by an all-new engine, Sonic Unleashed™ merges classic Sonic gameplay with the latest in next-generation innovation. Merging blistering 2D action with meticulously rendered 3D environments, players race through intriguing locations across the globe as Sonic to save a chaotic world.\nOn a quest for domination once more, Dr. Eggman unleashes a slumbering beast from the center of\nthe world. The event causes a devastating tremor that spli...",
+      "cover": "https://media.rawg.io/media/games/553/553274881e0897c95ad75de9627265c3.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/e4b/e4b828fc5816a8024addcd1ea505cdf5.jpg",
+        "https://media.rawg.io/media/screenshots/268/268b35adcc0f5468b99d38b3758ee7d6.jpg",
+        "https://media.rawg.io/media/screenshots/756/756cda65558759f3157f0a093e6ba714.jpg"
+      ]
+    },
+    {
       "id": "597a71d6-0aae-46e6-a547-7e0a035069c1",
       "title": "Sonic wings reunion",
       "tags": "navinha",
@@ -12123,6 +13533,23 @@
       "traducao": false
     },
     {
+      "id": "0d5104da-7dbc-48f5-b838-03f747623ffb",
+      "title": "Spider man 2",
+      "tags": "Mundo aberto",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Spider man 2(Mundo aberto)",
+      "description": "Marvel's Spider-Man 2 is a 2023 action-adventure game developed by Insomniac Games and published by Sony Interactive Entertainment. It is based on the Marvel Comics character Spider-Man, and features a narrative inspired by its long-running comic book mythology which is also derived from various adaptations in other media. It is the third entry in the Marvel's Spider-Man series, acting as a sequel to Marvel's Spider-Man (2018) and a follow-up to Marvel's Spider-Man: Miles Morales (2020). The plo...",
+      "cover": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d0130e17-a904-49fb-bc3c-02094dbefaac/dk7e5ti-0739709c-4b61-42e7-bc73-26eabbf346b8.jpg/v1/fill/w_752,h_1062,q_70,strp/spider_man_2_playstation_2_cover_by_archsys6_dk7e5ti-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MjkwMyIsInBhdGgiOiJcL2ZcL2QwMTMwZTE3LWE5MDQtNDlmYi1iYzNjLTAyMDk0ZGJlZmFhY1wvZGs3ZTV0aS0wNzM5NzA5Yy00YjYxLTQyZTctYmM3My0yNmVhYmJmMzQ2YjguanBnIiwid2lkdGgiOiI8PTIwNTcifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.DFmU3lwsYl4nXRF1YMHSy6MPKeK-PJDGzI76s4ixS-4",
+      "images": [
+        "https://c8.alamy.com/compes/2d4r310/spider-man-sony-playstation-2-ps2-solo-para-uso-editorial-2d4r310.jpg"
+      ]
+    },
+    {
       "id": "ec7a5313-45d4-438b-ac7f-478d11ac6fa7",
       "title": "Spin rhythmXD",
       "tags": "Ritmo",
@@ -12235,6 +13662,23 @@
       "traducao": false
     },
     {
+      "id": "78ae6669-f90a-4049-a6a9-e1f7541a3785",
+      "title": "SpongeBob SquarePants: Titans of the Tide",
+      "tags": "Plataforma 3d",
+      "genre": "Plataforma,Ação,Aventura",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "SpongeBob SquarePants: Titans of the Tide(Plataforma 3d)",
+      "description": "Prepare to be scared! A clash between the Flying Dutchman and King Neptune has unleashed ghostly mayhem all over Bikini Bottom. Switch seamlessly between SpongeBob and Patrick, combine their unique skills and save Bikini Bottom from total ghostification!",
+      "cover": "https://media.rawg.io/media/games/1a1/1a12d14fdf05fa7a62aa8e65e02b984e.jpeg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/d4a/d4a85a413b9f301c7815f4ccca2c5cfa.jpg"
+      ]
+    },
+    {
       "id": "feee9137-954a-4d6d-85b0-2a03d21412db",
       "title": "Sports Story",
       "tags": "Rpg de Esporte",
@@ -12268,7 +13712,7 @@
       "raw": "Spyro Reignited Trilogy(Plataforma 3d)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -12290,6 +13734,25 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "a2a21805-ca26-4f1a-849b-0fbbd706a6d5",
+      "title": "Star fox adventures",
+      "tags": "Aventura",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Star fox adventures(Aventura)",
+      "description": "Star Fox Adventures is an action-adventure video game, developed by Rare and published by Nintendo. Although the game's original concept was intended for the Nintendo 64, Shigeru Miyamoto convinced Rare to re-design the game to be both a part of the Star Fox series and as a launch title for the GameCube. The game was released on September 23, 2002, and was the final Nintendo game that Rare developed, before it was acquired by Microsoft to be a part of its Xbox division the day after the game's r...",
+      "cover": "https://media.rawg.io/media/games/502/502b0f95b25a373e9674856beb678fcd.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/9e3/9e34475c95f014d1ec5f3f237ec81b37.jpg",
+        "https://media.rawg.io/media/screenshots/059/05983ac59435118394de300b7e70d0ee.jpg",
+        "https://media.rawg.io/media/screenshots/e5e/e5eda804a75e90451df3d5fbacd8def2.jpg"
+      ]
     },
     {
       "id": "574d43de-6108-4f04-8597-654d43838f5c",
@@ -12500,6 +13963,25 @@
       "traducao": false
     },
     {
+      "id": "5f3d3fbe-769e-4441-add7-2c3dd3b81f47",
+      "title": "STEINS;GATE",
+      "tags": "Narrativo",
+      "genre": "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "STEINS;GATE(Narrativo)",
+      "description": "A new story in the critically-acclaimed STEINS;GATE series. From the depths of despair--explore a whole new world line. Your favorite characters return alongside a brand new cast!\n\nKey Features\n\n- STEINS;GATE 0 continues the time travelling theme - but adds artificial intelligence as its central hook \n- Help a group of young students bend time to their will and prevent the onset of World War 3 \n- Beautiful artwork and engaging story for an unforgettable experience \n- Tells the story of an 'Alter...",
+      "cover": "https://media.rawg.io/media/screenshots/309/3098871f6c34615173edca785ebbf1d3.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/c0b/c0bdf241100ba604c41e43dbfcb3b7d7.jpg",
+        "https://media.rawg.io/media/screenshots/838/838e4d6da806fa4301a9362367bff0e5.jpg",
+        "https://media.rawg.io/media/screenshots/c96/c963b49ad6b54253323c98ec503b0ae4.jpg"
+      ]
+    },
+    {
       "id": "a4f18123-7bcd-4a12-9f63-1d09ab334d39",
       "title": "Storm Lancers",
       "tags": "rogue like",
@@ -12572,6 +14054,25 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "e6636a3a-6c30-4a78-ab23-b8c93aa8ca60",
+      "title": "Street Fighter IV",
+      "tags": "Luta",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Street Fighter IV(Luta)",
+      "description": "STREET FIGHTER IV is a fighting game, the fourth main installment in Capcom’s Street Fighter series.  \n\n###Plot \nStorywise the game is a sequel to Street Fighter II and prequel to Street Fighter III. The S.I.N corporation begins a new tournament for the best fighters from all over the world. Although each participant has its reason to take part in the tournament, the S.I.N’s motivation behind it is to collect necessary data from fighters to complete a bio-weapon project BLECE.  \n\n###Gameplay \nLi...",
+      "cover": "https://media.rawg.io/media/games/0a2/0a2ee705109a6d8d94e28bef03f6d598.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/e17/e1703f27f81787fbdf97ede441ba7975.jpg",
+        "https://media.rawg.io/media/screenshots/b6f/b6fe83046b89c445a2ed6aa2904ddc9c.jpg",
+        "https://media.rawg.io/media/screenshots/3ab/3abd84e23cbe23ea95b8c2a0594d26e7.jpg"
+      ]
     },
     {
       "id": "48adea43-5a9e-4394-b885-bc17639a9cfa",
@@ -12758,7 +14259,7 @@
       "raw": "SUPER CRAZY RHYTHM CASTLE(Ritmo)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -13151,9 +14652,9 @@
       "raw": "Tales of Berseria(Jrpg)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
-      "ptBr": false,
-      "traducao": true
+      "favorite": true,
+      "ptBr": true,
+      "traducao": false
     },
     {
       "id": "fdf05e7f-c6d0-4f52-ac17-a8c92b1770a7",
@@ -13172,7 +14673,7 @@
         "https://media.rawg.io/media/screenshots/b4d/b4d78cecdc6c219209bd8680975eb837.jpg"
       ],
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "f42bdd62-6582-4a7e-b00e-68866405df4b",
@@ -13191,7 +14692,7 @@
       "nintendo": false,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "5cfacfc8-9585-4377-9b54-56f44daa377c",
@@ -13229,7 +14730,7 @@
       "nintendo": false,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "8349e961-6420-46f8-9976-75a1aaa748e5",
@@ -13246,7 +14747,7 @@
       "raw": "Tales of Vesperia: Definitive Edition(Jrpg)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -13265,7 +14766,7 @@
       "raw": "Tales of Xillia(Jrpg)",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -13401,6 +14902,25 @@
       "traducao": false
     },
     {
+      "id": "798cb5b4-3de1-4da6-8df4-98a26232ddfa",
+      "title": "Terranigma",
+      "tags": "Action rpg",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Terranigma(Action rpg)",
+      "description": "The planet known to its inhabitants as Earth is composed out of two realms - the surface, or Lightside, and the underground world, or Darkside. Two cosmic forces, called God and Devil by the humans, were fighting each other fiercely until their final battle in Antarctica led to a catastrophe: the continents of the surface world submerged into the ocean, presumably eradicating all life on the Lightside.\n\nMeanwhile, the isolated underworld, consisting of frozen crystal mountains and lava rivers, c...",
+      "cover": "https://media.rawg.io/media/games/37a/37ab5ca14d8ccd5bd366b06d5a73533f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/b9f/b9f318909c8aa81f09518a9fe29c7bb2.jpg",
+        "https://media.rawg.io/media/screenshots/46d/46df5da1436ef799319c290db3f9dbc5.jpg",
+        "https://media.rawg.io/media/screenshots/1b0/1b028f6eea0e97614be78639cbaf0144.jpg"
+      ]
+    },
+    {
       "id": "bfb148b6-875c-45d2-9921-c0d4560a6a91",
       "title": "Tetris Effect",
       "tags": "",
@@ -13494,6 +15014,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": true
+    },
+    {
+      "id": "9d0fab07-2615-4c32-9665-5969a85f0637",
+      "title": "The Godfather: The Game",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "The Godfather: The Game",
+      "description": "The Godfather puts you into the action of the legendary films. After a life of small-time jobs and petty thefts, you are accepted into the Corleone family.\n\nGAME FEATURES\n\nControl New York\nJoin the Corleone Family in the battle to rule the city and exert power over the other NY families: Stracci, Tattaglia, Cuneo, and Barzini. How you go about gaining power—through negotiation, intimidation, or a strategic mix …\n\nDo It Your Way\n\nThe non-linear action adventure gameplay features original...",
+      "cover": "https://media.rawg.io/media/games/826/82651419404a468b4aade80ba9f73e3b.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/325/325b7390d65256dc015e6f6e47109e50.jpg",
+        "https://media.rawg.io/media/screenshots/33f/33f4fffa779e3c0e60c001b4708a0aa6.jpg",
+        "https://media.rawg.io/media/screenshots/507/5070d6fa2c295cd170f1a503456a46a8.jpg"
+      ]
     },
     {
       "id": "a760a6aa-276c-4e8d-88f3-1df576274b84",
@@ -13609,6 +15148,25 @@
       "traducao": false
     },
     {
+      "id": "d159c53d-55c0-4d1a-8049-e6510d460392",
+      "title": "The Last Remnant Remastered",
+      "tags": "Jrpg",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "The Last Remnant Remastered(Jrpg)",
+      "description": "Last released in 2008, The Last Remnant captured the hearts and minds of gamers with its enthralling story, countless characters and intricate battle system.\nNow this classic RPG is back with a Remastered version and is coming to PlayStation 4 with even more beautiful graphics, enhanced via an updated game engine.\n\nThe Last Remnant told the story of a world filled with Remnants — mysterious artifacts from an ancient era.\n\nNo one knew who created the Remnants, or how long they had existed, b...",
+      "cover": "https://media.rawg.io/media/games/af2/af220b156b4d0e2f5d8a81f33136244d.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/47e/47e3b383480380c60fc8b27150fdac20.jpg",
+        "https://media.rawg.io/media/screenshots/0ce/0ce839438881c48c978c7f9a670757cd.jpg",
+        "https://media.rawg.io/media/screenshots/059/059d24761a86c01516c45b2622747bfc.jpg"
+      ]
+    },
+    {
       "id": "1b98ed23-d726-46d7-b7cf-d4abfde03c63",
       "title": "The Legend of Heroes: Trails beyond the Horizon",
       "tags": "Jrpg",
@@ -13672,7 +15230,7 @@
       "genre": "RPG,RPG Tático e visual novel",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "The Legend of Heroes: Trails of Cold Steel(Jrpg)",
       "description": "Among the nations on the Zemurian continent, the mighty Erebonian Empire has been quick to outwardly stake its claim militarily; yet politically, ugly bouts of internal conflict between the upper class and commoners attempting to rise to power have been steadily intensifying day by day. The Noble and Reformist Factions have been none too kind to one another over the years, and tensions between the two only stand to worsen if compromises aren’t made in the very near future.\nRean Schwarzer, like a...",
       "cover": "https://media.rawg.io/media/games/291/2917eaf996afa24584de1f020ce6571a.jpg",
@@ -13815,7 +15373,7 @@
       "nintendo": false,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "eede9b92-5baa-44a9-a84c-840ff8fabf97",
@@ -13926,6 +15484,44 @@
       "favorite": false,
       "ptBr": true,
       "traducao": false
+    },
+    {
+      "id": "6c2bb946-5453-482f-a52a-09bd833c43c1",
+      "title": "The Legend of Zelda: The Wind Waker",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "The Legend of Zelda: The Wind Waker",
+      "description": "The Legend of Zelda: The Wind Waker is an action-adventure game developed and published by Nintendo for the GameCube home video game console. The tenth installment in The Legend of Zelda series, it was released in Japan in December 2002, in North America in March 2003, and in Europe in May 2003.\nThe game is set on a group of islands in a vast sea, a departure for the series. The player controls series protagonist Link as he attempts to save his sister from the sorcerer Ganon and becomes embroile...",
+      "cover": "https://media.rawg.io/media/games/45f/45f6d31b0fcefe029e33d258a7beb6a2.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/5e4/5e4fb12597bbefa12e15d7143ebdc4d6.jpg",
+        "https://media.rawg.io/media/screenshots/1fd/1fd393d859ba5a0c82801e5d3f10913c.jpg",
+        "https://media.rawg.io/media/screenshots/069/0699d0e8adc3db06dc8b6bc43918a2d2.jpg"
+      ]
+    },
+    {
+      "id": "330168f6-7e84-4a9a-807d-e0c471b90434",
+      "title": "The Legend of Zelda: Twilight Princess",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "The Legend of Zelda: Twilight Princess",
+      "description": "When an evil darkness enshrouds the land of Hyrule, a young farm boy\nnamed Link must awaken the hero – and the animal – within. When Link\ntravels to the Twilight Realm, he transforms into a wolf and must scour\nthe land with the help of a mysterious girl named Midna. Besides his\ntrusty sword and shield, Link will use his bow and arrows by aiming with\nthe Wii Remote controller, fight while on horseback and use a wealth of\nother items, both new and old.\n\nThe Legend of Zelda: Twilight Princess is pa...",
+      "cover": "https://media.rawg.io/media/games/dd1/dd167cf8753db3748a975d61cc926e54.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/e9e/e9e7d1b82c9b6283a5dcfc884fad318c.jpg",
+        "https://media.rawg.io/media/screenshots/459/459b9e27b1490254c78a1926e55e5c68.jpg",
+        "https://media.rawg.io/media/screenshots/d07/d07efee9b28bfc7725ee1d6928917757.jpg"
+      ]
     },
     {
       "id": "661bc63b-7275-4dc7-9f53-fd80e69250d3",
@@ -14135,6 +15731,44 @@
       "traducao": false
     },
     {
+      "id": "645ab7a0-2b02-423c-8d1a-dfc1b2af74a6",
+      "title": "The Simpsons: Hit & Run",
+      "tags": "GTA LIKE",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "The Simpsons: Hit & Run(GTA LIKE)",
+      "description": "Jogo de Nintendo Switch. GTA LIKE",
+      "cover": "https://media.rawg.io/media/screenshots/d20/d20a46fb6d3b176b2613b2c234c710d5.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/16d/16d58b9217f9370af63042a56c8ab49d.jpg",
+        "https://media.rawg.io/media/screenshots/89a/89a499c13ab81e3821b36e2b07d6f17f.jpg",
+        "https://media.rawg.io/media/screenshots/554/5547a277569d5b0eed570ba60b811a7c.jpg"
+      ]
+    },
+    {
+      "id": "2a602b96-bdd3-4113-9a4e-d2cc769ff799",
+      "title": "The sims 3",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "The sims 3",
+      "description": "The Sims 3 is the third part of its series. Like all Sims game, it allows the player to control the life of a person or even a whole family.\n\n###Character creation\nBefore the main game starts, the player has to create his or her character, called sim. The player can choose to play as a single character or a family. The game allows full customization for each sim. The player chooses their gender, age, race, and body type, as well as their traits that influence the sim's in-game behavior. The trai...",
+      "cover": "https://media.rawg.io/media/games/369/36914d895c20e35f273286145c267764.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/a56/a56968ef78483b463f181df3e958fa91.jpg",
+        "https://media.rawg.io/media/screenshots/b6d/b6d8aadd57b488f4475cb3b9c7964ef7.jpg",
+        "https://media.rawg.io/media/screenshots/a3d/a3dba5a0a6d98f7c2281a5bc412f9501.jpg"
+      ]
+    },
+    {
       "id": "235dedc7-c4ed-4c94-a525-230265cf286c",
       "title": "The smurfs - dreams",
       "tags": "plataforma 3d",
@@ -14268,6 +15902,25 @@
       "traducao": false
     },
     {
+      "id": "079af1d7-92fc-4d12-87cd-b86f2b5c91d5",
+      "title": "The Witcher 2: Assassins of Kings",
+      "tags": "",
+      "genre": "PORTS(Jogos de outra plataforma portado para o Switch)",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": false,
+      "raw": "The Witcher 2: Assassins of Kings",
+      "description": "The Games on Demand version supports English.  Download the manual for this game by locating the game on http://marketplace.xbox.com and selecting “See Game Manual\".  The Witcher 2: Assassins of Kings features a thoroughly engrossing, mature storyline that defines a new standard for realistic,non-linear game narration. In addition to an epic story, the game features a complex combat system that uniquely combines deep tactical elements with dynamic action.",
+      "cover": "https://media.rawg.io/media/games/bba/bba9dff323894856be2b2638f2b8aed0.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/3f9/3f9a2ba98dd726208205b1ce243a84a1.jpg",
+        "https://media.rawg.io/media/screenshots/95c/95c8aae66a90590714a753b2f284e659.jpg",
+        "https://media.rawg.io/media/screenshots/be4/be49e4dcb0b113cfbcbbeedca42084a5.jpg"
+      ]
+    },
+    {
       "id": "63d08e5a-0558-4800-9c90-60e6e188dc68",
       "title": "The Witcher 3: Wild Hunt",
       "tags": "Rpg mundo aberto",
@@ -14396,7 +16049,7 @@
       "raw": "Tinykin(Plataforma 3d)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -14453,7 +16106,7 @@
       "raw": "Tomb Raider: Definitive Edition",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": true,
       "traducao": false
     },
@@ -14498,7 +16151,7 @@
       "genre": "Esportes",
       "multiplayer": true,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "raw": "Tony Hawk's Pro Skater 3 + 4(Skate)",
       "description": "Digital Deluxe EditionPurchase the Digital Deluxe Edition to skate as the Doom Slayer and rip and tear through a ton of additional content.The Digital Deluxe Edition includes:The Doom Slayer and The Revenant playable skaters, each includes 2 secret moves. The Doom Slayer includes 2 unique outfits and the Unmaykr Hoverboard skate deck.Additional songs included with the in-game soundtrackExclusive Doom Slayer, Revenant, and Create-a-Skater skate decksExclusive themed Create-a-Skater ItemsWireframe...",
       "cover": "https://media.rawg.io/media/games/fb5/fb5453ec554d23caa221a6c8c4fd9279.jpg",
@@ -14528,6 +16181,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "3e94081f-490f-4f84-a744-c438462949fc",
+      "title": "Tools Up!",
+      "tags": "Overcooked like de construção de casa",
+      "genre": "Party game",
+      "multiplayer": true,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Tools Up!(Overcooked like de construção de casa)",
+      "description": "Imagine you and your friends renovating a house - busy work right? Well you can test them out in this hasty and fun co-op game! Tools Up! lets you gather up to four players on your couch and paint walls, tear off wallpapers and move uh… couches against the clock! So be sure not to get in the way!\nThe inhabitants of a mysterious skyscraper left their homes in your hands. All that is left is a blueprint of how the house should look when they come back. Cooperate (or don’t - we don’t judge) with yo...",
+      "cover": "https://media.rawg.io/media/screenshots/1f0/1f0427f263cbd049c49cb3711a4898d8.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/4c7/4c7b52ba6d1cc3ec088b3d6e77a5164c.jpg",
+        "https://media.rawg.io/media/screenshots/96a/96a3782ad3567baaebd34d3cdd145501.jpg",
+        "https://media.rawg.io/media/screenshots/152/152107e948b036071a04c6fb9d05009e.jpg"
+      ]
     },
     {
       "id": "9100caa9-e742-4727-be99-7c1e0c765b6c",
@@ -14566,6 +16238,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "7c4829c5-2255-4b9b-b757-ea4102fcc4a9",
+      "title": "Tormented Souls",
+      "tags": "Terror estilo Re de ps1",
+      "genre": "Terror",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": false,
+      "raw": "Tormented Souls(Terror estilo Re de ps1)",
+      "description": "Caroline Walker is back in the sequel to the award-winning classic survival horror. Stalk the halls of haunting monasteries and other nightmarish locations. Brace yourself to confront terrifying creatures armed only with makeshift weapons as you desperately try to rescue your cursed sister.\nAfter the events of Wildberger Hospital, Caroline yearns for a normal life with her younger sister, Anna. However, fate has other plans. As Anna falls victim to a mysterious affliction, coughing blood and exp...",
+      "cover": "https://media.rawg.io/media/games/69b/69bb7cc65186b07978fd173138bb02ad.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/740/7407c3a004a815bed3af73ae9e295709.jpg",
+        "https://media.rawg.io/media/screenshots/540/540463c5b1a9ec80ba2354734db73d61.jpg",
+        "https://media.rawg.io/media/screenshots/14c/14c4625650940c9d1a73b08152181538.jpg"
+      ]
     },
     {
       "id": "2fa6b66f-79b2-4ea1-8803-11d98254d143",
@@ -14623,6 +16314,25 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "2e93c609-5490-4827-a2d7-213e9142644a",
+      "title": "Toy Story 3: Retro roundup",
+      "tags": "Coleção de jogos toy story",
+      "genre": "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Toy Story 3: Retro roundup(Coleção de jogos toy story)",
+      "description": "The creators of the beloved “Toy Story” films re-open the toy box and bring movie goers back to the delightful world of our favorite gang of toy characters in “Toy Story 3”. As Andy prepares to depart for college, Buzz, Woody and the rest of his loyal toys are troubled about their uncertain future. Directed by Lee Unkrich (co-director of “Toy Story 2” and “Finding Nemo”), “Toy Story 3” is a comical new adventure in Disney Digital 3D that lands the toys in a room full of untamed tots who can’t wa...",
+      "cover": "https://media.rawg.io/media/screenshots/96b/96b7b70de1d4c9641f4702f3e7b0363f.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/a4a/a4a270504fe603133f9c510a8b2cc36c.jpg",
+        "https://media.rawg.io/media/screenshots/6a3/6a30bedc3aca9ea321d6693be2f1d1ab.jpg",
+        "https://media.rawg.io/media/screenshots/306/3063f5189c4abb9b2e5b3f493f21f456.jpg"
+      ]
     },
     {
       "id": "79d7047f-2816-4030-876d-2f5383cbd076",
@@ -14692,7 +16402,7 @@
       "raw": "Triangle Strategy(Rpg Tático)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -15359,6 +17069,25 @@
       "traducao": false
     },
     {
+      "id": "9a4427bb-372f-4913-884f-4544dfa1dc98",
+      "title": "Well Dweller",
+      "tags": "Metroidvania",
+      "genre": "Metroidvânia",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": true,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Well Dweller(Metroidvania)",
+      "description": "Deep within the forest, at the bottom of a well, lives the only creature brave enough to kill the queen...\n\n\nWELL DWELLER is a dark fairy-tale metroidvania made by the creators of Crypt Custodian and Islets!\n\nPlay as Glimmer - a tiny bird armed with a matchstick- who must burn the wicked queen to save his family. Explore a dark fairy-tale landscape and befriend the charming characters who reside in the kingdom’s underbelly. Battle terrifying beasts and gain new abilities to expand your map. Solv...",
+      "cover": "https://media.rawg.io/media/screenshots/773/77371e56a9482d41b41565d04046a912.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/f25/f25d3ef04d9b8a58cce39029e1080401.jpg",
+        "https://media.rawg.io/media/screenshots/354/354a33f130cd2b3caac8b4bc2bd93bba.jpg",
+        "https://media.rawg.io/media/screenshots/bd3/bd3f5ea98a891a48e2026782940987ba.jpg"
+      ]
+    },
+    {
       "id": "ba0f4d0f-d570-4ae7-86a4-60583f509503",
       "title": "Wild dogs",
       "tags": "plataforma 2d",
@@ -15676,7 +17405,7 @@
       "raw": "Xenoblade Chronicles X: Definitive Edition(Jrpg)",
       "multiplayer": false,
       "nintendo": true,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -15733,7 +17462,7 @@
       "raw": "Yakuza kiwami(Action rpg)",
       "multiplayer": false,
       "nintendo": false,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": false
     },
@@ -15773,7 +17502,7 @@
       "nintendo": true,
       "favorite": false,
       "ptBr": false,
-      "traducao": false
+      "traducao": true
     },
     {
       "id": "139b1faa-8113-465a-beea-606fcda4ee26",
@@ -15866,7 +17595,7 @@
       "raw": "Yoshi's Crafted World(Plataforma 2d)",
       "multiplayer": true,
       "nintendo": true,
-      "favorite": false,
+      "favorite": true,
       "ptBr": false,
       "traducao": true
     },
@@ -15983,6 +17712,25 @@
       "traducao": true
     },
     {
+      "id": "5524395b-9528-4c0c-9c44-8d84de18a495",
+      "title": "Ys: Memories of Celceta",
+      "tags": "Action rpg",
+      "genre": "RPG,RPG Tático e visual novel",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": true,
+      "favorite": false,
+      "raw": "Ys: Memories of Celceta(Action rpg)",
+      "description": "In Ys: Memories of Celceta, developer Falcom revisits the land and characters of Japanese cult favorite Ys IV for its first ever North American debut. This re-envisioning of the fourth installment in the Ys series takes a brand new approach, changing and framing the story of Ys IV within an all-new tale of conspiracy, deception and mystery. Featuring an updated version of the party-based battle system from Ys Seven, as well as the largest and most varied overworld in series history, Ys: Memories...",
+      "cover": "https://media.rawg.io/media/screenshots/5dc/5dc58d9e42bb80411ade0dedc2bc73bf.jpeg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/444/4440c6e6d4cdf058c91175edfb0930bb.jpg",
+        "https://media.rawg.io/media/screenshots/627/6272a3af008c45e350046627888fe7fe.jpg",
+        "https://media.rawg.io/media/screenshots/c9c/c9c1a95952b2159e1f3de372dac39d32.jpg"
+      ]
+    },
+    {
       "id": "e57b52f7-c7f9-4690-bb0b-567fa4a164b5",
       "title": "Yurukill: The Calumniation Games",
       "tags": "Navinha",
@@ -16000,10 +17748,29 @@
       "favorite": false,
       "ptBr": false,
       "traducao": false
+    },
+    {
+      "id": "76cabd3f-354e-4228-80cf-9b8ef358037f",
+      "title": "Zero Escape: Zero Time Dilemma",
+      "tags": "Point click",
+      "genre": "Coleções,Pointclick,Puzzle,Narrativo e jogos diferentes",
+      "multiplayer": false,
+      "nintendo": false,
+      "ptBr": false,
+      "traducao": false,
+      "favorite": true,
+      "raw": "Zero Escape: Zero Time Dilemma(Point click)",
+      "description": "The experiment wasn’t supposed to be like this.\nNine participants awaken in an underground facility, imprisoned with a strange black bracelet on their wrists. To escape, they must play a game with deadly consequences. The rules are simple--after six people are killed, the escape hatch will open. Who will live, and who will die? The choice is yours. Let the Decision Game begin…\nGame Features\nThink Your Way Out\nExplore 3-D environments for clues to solve mind-bending puzzles and escape your prison...",
+      "cover": "https://media.rawg.io/media/games/e77/e77ceadde635a080738bcde211687776.jpg",
+      "images": [
+        "https://media.rawg.io/media/screenshots/094/094bb724d3fa8cb30cb0adee06716224.jpg",
+        "https://media.rawg.io/media/screenshots/5c0/5c0e61f187ee7734fe9dff26218654be.jpg",
+        "https://media.rawg.io/media/screenshots/3ba/3ba0d53ca7b7a83c3468c64b444e9b4c.jpg"
+      ]
     }
   ],
   "title": "Jogos bons para Nintendo Switch",
-  "version": "v5-2026-06-30",
+  "version": "v9-2026-11-28",
   "genres": [
     "Briga de rua, Runandgun",
     "Corrida",
@@ -16015,6 +17782,7 @@
     "Mundo aberto,Sandbox",
     "Party game",
     "Plataforma,Ação,Aventura",
+    "PORTS(Jogos de outra plataforma portado para o Switch)",
     "RPG,RPG Tático e visual novel",
     "Rogue Like",
     "Simulador,jogo de criação,Fazenda e cozy games",

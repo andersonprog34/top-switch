@@ -1,6 +1,6 @@
 const STORAGE_KEY = "switch-games-catalog";
 const DATA_VERSION_KEY = "games-data-version";
-const DATA_VERSION = "v5-2026-06-30";
+const DATA_VERSION = "v9-2026-11-28";
 
 const ICON = {
   search: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M19 19l-4-4"/></svg>`,
@@ -232,6 +232,11 @@ function populateFilterGenres() {
     opt.dataset.genre = "";
     sel.appendChild(opt);
   });
+
+  if (!Array.from(sel.options).some((o) => o.value === filterValue)) {
+    filterValue = "all";
+  }
+  sel.value = filterValue;
 }
 
 function getFilteredGames() {
@@ -276,9 +281,10 @@ function render() {
 }
 
 function renderSearchResults(games) {
+  const queryLabel = searchQuery.trim() ? ` para "${escapeHtml(searchQuery)}"` : "";
   catalogEl.innerHTML = `
     <p class="search-results-info">
-      ${games.length} jogo${games.length !== 1 ? "s" : ""} encontrado${games.length !== 1 ? "s" : ""} para "${escapeHtml(searchQuery)}"
+      ${games.length} jogo${games.length !== 1 ? "s" : ""} encontrado${games.length !== 1 ? "s" : ""}${queryLabel}
     </p>
     <section class="genre-section">
       <div class="cards-grid">${games.map((g, i) => renderCard(g, i)).join("")}</div>
@@ -294,7 +300,10 @@ function renderGenreSection(genre, games) {
           <h2 class="genre-title">${escapeHtml(genre)}</h2>
           <span class="genre-count">${games.length} jogo${games.length !== 1 ? "s" : ""}</span>
         </div>
-        <button type="button" class="btn btn-add" data-add-genre="${escapeAttr(genre)}">+ Adicionar jogo</button>
+        <div class="genre-actions">
+          <button type="button" class="btn btn-remove" data-remove-genre="${escapeAttr(genre)}" title="Remover gênero">Remover gênero</button>
+          <button type="button" class="btn btn-add" data-add-genre="${escapeAttr(genre)}">+ Adicionar jogo</button>
+        </div>
       </div>
       ${
         games.length
@@ -396,7 +405,9 @@ function addNewGenre(name) {
   catalog.genres.push(name);
   catalog.genres.sort((a, b) => a.localeCompare(b, "pt-BR", { sensitivity: "base" }));
   saveToStorage();
+  populateFilterGenres();
   populateGenreSelect(name, name);
+  render();
 }
 
 function openGameModal(mode, presetGenre = "") {
@@ -456,6 +467,22 @@ function deleteGame(id) {
   sortGames();
   saveToStorage();
   detailModal.close();
+  render();
+}
+
+function removeGenre(genre) {
+  const count = catalog.games.filter((g) => g.genre === genre).length;
+  const gamesWarning = count
+    ? `\n\nOs ${count} jogo${count !== 1 ? "s" : ""} deste gênero também ser${count !== 1 ? "ão" : "á"} excluído${count !== 1 ? "s" : ""}.`
+    : "";
+
+  if (!confirm(`Remover o gênero "${genre}"?${gamesWarning}`)) return;
+
+  catalog.genres = catalog.genres.filter((g) => g !== genre);
+  catalog.games = catalog.games.filter((g) => g.genre !== genre);
+
+  saveToStorage();
+  populateFilterGenres();
   render();
 }
 
@@ -804,6 +831,13 @@ catalogEl.addEventListener("click", (e) => {
   if (deleteBtn) {
     e.stopPropagation();
     deleteGame(deleteBtn.dataset.delete);
+    return;
+  }
+
+  const removeGenreBtn = e.target.closest("[data-remove-genre]");
+  if (removeGenreBtn) {
+    e.stopPropagation();
+    removeGenre(removeGenreBtn.dataset.removeGenre);
     return;
   }
 
